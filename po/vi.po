@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: mainuan-welcome\n"
 "Report-Msgid-Bugs-To: https://github.com/mainuan/build/issues\n"
-"POT-Creation-Date: 2026-11-19 01:53-0300\n"
+"POT-Creation-Date: 2026-12-13 20:39-0300\n"
 "PO-Revision-Date: 2026-11-16 12:18-0300\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: vi <https://github.com/mainuan>\n"
@@ -44,12 +44,12 @@ msgctxt "@title navigation page"
 msgid "Appearance"
 msgstr "Diện mạo"
 
-#: qml/Main.qml:83 qml/Main.qml:207
+#: qml/Main.qml:83 qml/Main.qml:216
 msgctxt "@title navigation page"
 msgid "Office"
 msgstr "Văn phòng"
 
-#: qml/Main.qml:84 qml/Main.qml:208
+#: qml/Main.qml:84 qml/Main.qml:220
 msgctxt "@title navigation page"
 msgid "Browsers"
 msgstr "Trình duyệt"
@@ -78,11 +78,11 @@ msgstr "Hiện màn hình này khi khởi động hệ thống"
 msgid "Opens this screen automatically when you log in to your session"
 msgstr "Tự động mở màn hình này khi bạn đăng nhập vào phiên làm việc"
 
-#: qml/Main.qml:207
+#: qml/Main.qml:216
 msgid "Install productivity tools or open online services."
 msgstr "Cài đặt công cụ năng suất hoặc mở các dịch vụ trực tuyến."
 
-#: qml/Main.qml:208
+#: qml/Main.qml:220
 msgid "Choose your preferred browser to surf the web."
 msgstr "Chọn trình duyệt bạn ưa thích để lướt web."
 
@@ -1571,7 +1571,7 @@ msgctxt "@info %1 is an application or component name"
 msgid "Could not open %1."
 msgstr "Không mở được %1."
 
-#: src/services/LayoutService.cpp:36 src/services/LayoutService.cpp:409
+#: src/services/LayoutService.cpp:36 src/services/LayoutService.cpp:406
 #, kde-format
 msgid "Invalid layout."
 msgstr "Bố cục không hợp lệ."
@@ -1649,72 +1649,72 @@ msgctxt "desktop layout name"
 msgid "Tiling"
 msgstr "Xếp ô"
 
-#: src/services/LayoutService.cpp:394
+#: src/services/LayoutService.cpp:391
 #, kde-format
 msgid "Could not measure the layout segments."
 msgstr "Không đo được các phân đoạn của bố cục."
 
-#: src/services/LayoutService.cpp:400
+#: src/services/LayoutService.cpp:397
 #, kde-format
 msgid "The segments did not settle without overlapping on this screen."
 msgstr ""
 "Các phân đoạn không thể sắp xếp mà không chồng lên nhau trên màn hình này."
 
-#: src/services/LayoutService.cpp:416
+#: src/services/LayoutService.cpp:413
 #, kde-format
 msgid "Plasma did not respond; open the Welcome inside a KDE Plasma session."
 msgstr ""
 "Plasma không phản hồi; hãy mở ứng dụng Chào mừng trong một phiên KDE Plasma."
 
-#: src/services/LayoutService.cpp:423
+#: src/services/LayoutService.cpp:420
 #, kde-format
 msgid "Checking the launcher of the %1 layout…"
 msgstr "Đang kiểm tra trình khởi chạy của bố cục %1…"
 
-#: src/services/LayoutService.cpp:426
+#: src/services/LayoutService.cpp:423
 #, kde-format
 msgid "Could not load the layout scripts; nothing was changed."
 msgstr "Không nạp được các tập lệnh bố cục; không có gì bị thay đổi."
 
-#: src/services/LayoutService.cpp:437
+#: src/services/LayoutService.cpp:434
 #, kde-format
 msgid "Could not save a copy of the current layout; nothing was changed."
 msgstr "Không lưu được bản sao của bố cục hiện tại; không có gì bị thay đổi."
 
-#: src/services/LayoutService.cpp:440
+#: src/services/LayoutService.cpp:437
 #, kde-format
 msgid "Applying the %1 layout…"
 msgstr "Đang áp dụng bố cục %1…"
 
 #. i18n: %1 is a complete sentence explaining why the layout failed.
-#: src/services/LayoutService.cpp:445
+#: src/services/LayoutService.cpp:442
 #, kde-format
 msgid "%1 The previous layout was restored."
 msgstr "%1 Bố cục trước đó đã được khôi phục."
 
 #. i18n: “Restore Previous Layout” is the button on the Appearance page.
-#: src/services/LayoutService.cpp:447
+#: src/services/LayoutService.cpp:444
 #, kde-format
 msgid "%1 Could not restore automatically; use “Restore Previous Layout”."
 msgstr "%1 Không thể khôi phục tự động; hãy dùng “Khôi phục bố cục trước đó”."
 
 #. i18n: %2 is the raw error reported by Plasma.
-#: src/services/LayoutService.cpp:459
+#: src/services/LayoutService.cpp:456
 #, kde-format
 msgid "Could not apply the %1 layout (%2)."
 msgstr "Không áp dụng được bố cục %1 (%2)."
 
-#: src/services/LayoutService.cpp:469
+#: src/services/LayoutService.cpp:466
 #, kde-format
 msgid "The %1 layout was not completed."
 msgstr "Bố cục %1 chưa hoàn tất."
 
-#: src/services/LayoutService.cpp:474
+#: src/services/LayoutService.cpp:471
 #, kde-format
 msgid "%1 layout applied."
 msgstr "Đã áp dụng bố cục %1."
 
-#: src/services/LayoutService.cpp:478
+#: src/services/LayoutService.cpp:475
 #, kde-format
 msgid ""
 "%1 layout applied. Drag windows while holding Shift to snap them into the "
@@ -1722,22 +1722,22 @@ msgid ""
 msgstr ""
 "Đã áp dụng bố cục %1. Kéo cửa sổ trong khi giữ Shift để gắn chúng vào các ô."
 
-#: src/services/LayoutService.cpp:479
+#: src/services/LayoutService.cpp:476
 #, kde-format
 msgid "%1 layout applied, but the KWin tiles could not be configured."
 msgstr "Đã áp dụng bố cục %1, nhưng không cấu hình được các ô của KWin."
 
-#: src/services/LayoutService.cpp:554
+#: src/services/LayoutService.cpp:551
 #, kde-format
 msgid "Restoring the previous layout; Plasma will be restarted…"
 msgstr "Đang khôi phục bố cục trước đó; Plasma sẽ được khởi động lại…"
 
-#: src/services/LayoutService.cpp:556
+#: src/services/LayoutService.cpp:553
 #, kde-format
 msgid "Previous layout restored."
 msgstr "Đã khôi phục bố cục trước đó."
 
-#: src/services/LayoutService.cpp:557
+#: src/services/LayoutService.cpp:554
 #, kde-format
 msgid "Could not restore the previous layout."
 msgstr "Không khôi phục được bố cục trước đó."
@@ -1784,7 +1784,7 @@ msgstr "Thất bại: %1"
 msgid "Could not start Flatpak."
 msgstr "Không khởi động được Flatpak."
 
-#: src/services/StartupPreference.cpp:75 src/services/StartupPreference.cpp:92
+#: src/services/StartupPreference.cpp:95 src/services/StartupPreference.cpp:112
 #, kde-format
 msgid "Could not change the startup preference."
 msgstr "Không thay đổi được tuỳ chọn khởi động."

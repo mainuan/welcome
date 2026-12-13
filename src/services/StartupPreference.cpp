@@ -29,6 +29,26 @@ QString StartupPreference::overridePath() const
     return QDir(m_configHome).filePath(QStringLiteral("autostart/") + desktopFileName());
 }
 
+QString StartupPreference::firstLoginMarkerPath() const
+{
+    return QDir(m_configHome).filePath(QStringLiteral("mainuan-welcome/first-login-shown"));
+}
+
+void StartupPreference::autostarted()
+{
+    const QString marker = firstLoginMarkerPath();
+    if (QFileInfo::exists(marker)) {
+        return;
+    }
+    QDir().mkpath(QFileInfo(marker).absolutePath());
+    QSaveFile file(marker);
+    if (!file.open(QIODevice::WriteOnly) || !file.commit()) {
+        qCWarning(lcStartup) << "could not write" << marker << file.errorString();
+        return; // keep showing at login rather than hide it without the marker
+    }
+    setShowAtStartup(false);
+}
+
 bool StartupPreference::showAtStartup() const
 {
     return m_showAtStartup;

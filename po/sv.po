@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: mainuan-welcome\n"
 "Report-Msgid-Bugs-To: https://github.com/mainuan/build/issues\n"
-"POT-Creation-Date: 2026-11-19 01:53-0300\n"
+"POT-Creation-Date: 2026-12-13 20:39-0300\n"
 "PO-Revision-Date: 2026-11-16 12:18-0300\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: sv <https://github.com/mainuan>\n"
@@ -45,12 +45,12 @@ msgctxt "@title navigation page"
 msgid "Appearance"
 msgstr "Utseende"
 
-#: qml/Main.qml:83 qml/Main.qml:207
+#: qml/Main.qml:83 qml/Main.qml:216
 msgctxt "@title navigation page"
 msgid "Office"
 msgstr "Kontor"
 
-#: qml/Main.qml:84 qml/Main.qml:208
+#: qml/Main.qml:84 qml/Main.qml:220
 msgctxt "@title navigation page"
 msgid "Browsers"
 msgstr "Webbläsare"
@@ -79,11 +79,11 @@ msgstr "Visa den här skärmen vid systemstart"
 msgid "Opens this screen automatically when you log in to your session"
 msgstr "Öppnar den här skärmen automatiskt när du loggar in i sessionen"
 
-#: qml/Main.qml:207
+#: qml/Main.qml:216
 msgid "Install productivity tools or open online services."
 msgstr "Installera produktivitetsverktyg eller öppna onlinetjänster."
 
-#: qml/Main.qml:208
+#: qml/Main.qml:220
 msgid "Choose your preferred browser to surf the web."
 msgstr "Välj den webbläsare du föredrar för att surfa på webben."
 
@@ -1572,7 +1572,7 @@ msgctxt "@info %1 is an application or component name"
 msgid "Could not open %1."
 msgstr "Kunde inte öppna %1."
 
-#: src/services/LayoutService.cpp:36 src/services/LayoutService.cpp:409
+#: src/services/LayoutService.cpp:36 src/services/LayoutService.cpp:406
 #, kde-format
 msgid "Invalid layout."
 msgstr "Ogiltig layout."
@@ -1649,72 +1649,72 @@ msgctxt "desktop layout name"
 msgid "Tiling"
 msgstr "Sida vid sida"
 
-#: src/services/LayoutService.cpp:394
+#: src/services/LayoutService.cpp:391
 #, kde-format
 msgid "Could not measure the layout segments."
 msgstr "Kunde inte mäta layoutens segment."
 
-#: src/services/LayoutService.cpp:400
+#: src/services/LayoutService.cpp:397
 #, kde-format
 msgid "The segments did not settle without overlapping on this screen."
 msgstr "Segmenten kunde inte placeras utan att överlappa på den här skärmen."
 
-#: src/services/LayoutService.cpp:416
+#: src/services/LayoutService.cpp:413
 #, kde-format
 msgid "Plasma did not respond; open the Welcome inside a KDE Plasma session."
 msgstr "Plasma svarade inte. Öppna välkomstprogrammet i en KDE Plasma-session."
 
-#: src/services/LayoutService.cpp:423
+#: src/services/LayoutService.cpp:420
 #, kde-format
 msgid "Checking the launcher of the %1 layout…"
 msgstr "Kontrollerar programstartaren för layouten %1…"
 
-#: src/services/LayoutService.cpp:426
+#: src/services/LayoutService.cpp:423
 #, kde-format
 msgid "Could not load the layout scripts; nothing was changed."
 msgstr "Kunde inte läsa in layoutskripten. Ingenting ändrades."
 
-#: src/services/LayoutService.cpp:437
+#: src/services/LayoutService.cpp:434
 #, kde-format
 msgid "Could not save a copy of the current layout; nothing was changed."
 msgstr ""
 "Kunde inte spara en kopia av den aktuella layouten. Ingenting ändrades."
 
-#: src/services/LayoutService.cpp:440
+#: src/services/LayoutService.cpp:437
 #, kde-format
 msgid "Applying the %1 layout…"
 msgstr "Tillämpar layouten %1…"
 
 #. i18n: %1 is a complete sentence explaining why the layout failed.
-#: src/services/LayoutService.cpp:445
+#: src/services/LayoutService.cpp:442
 #, kde-format
 msgid "%1 The previous layout was restored."
 msgstr "%1 Den tidigare layouten återställdes."
 
 #. i18n: “Restore Previous Layout” is the button on the Appearance page.
-#: src/services/LayoutService.cpp:447
+#: src/services/LayoutService.cpp:444
 #, kde-format
 msgid "%1 Could not restore automatically; use “Restore Previous Layout”."
 msgstr ""
 "%1 Kunde inte återställa automatiskt. Använd ”Återställ föregående layout”."
 
 #. i18n: %2 is the raw error reported by Plasma.
-#: src/services/LayoutService.cpp:459
+#: src/services/LayoutService.cpp:456
 #, kde-format
 msgid "Could not apply the %1 layout (%2)."
 msgstr "Kunde inte tillämpa layouten %1 (%2)."
 
-#: src/services/LayoutService.cpp:469
+#: src/services/LayoutService.cpp:466
 #, kde-format
 msgid "The %1 layout was not completed."
 msgstr "Layouten %1 slutfördes inte."
 
-#: src/services/LayoutService.cpp:474
+#: src/services/LayoutService.cpp:471
 #, kde-format
 msgid "%1 layout applied."
 msgstr "Layouten %1 har tillämpats."
 
-#: src/services/LayoutService.cpp:478
+#: src/services/LayoutService.cpp:475
 #, kde-format
 msgid ""
 "%1 layout applied. Drag windows while holding Shift to snap them into the "
@@ -1723,22 +1723,22 @@ msgstr ""
 "Layouten %1 har tillämpats. Dra fönster medan du håller ned Skift för att "
 "fästa dem i rutorna."
 
-#: src/services/LayoutService.cpp:479
+#: src/services/LayoutService.cpp:476
 #, kde-format
 msgid "%1 layout applied, but the KWin tiles could not be configured."
 msgstr "Layouten %1 har tillämpats, men KWin-rutorna kunde inte ställas in."
 
-#: src/services/LayoutService.cpp:554
+#: src/services/LayoutService.cpp:551
 #, kde-format
 msgid "Restoring the previous layout; Plasma will be restarted…"
 msgstr "Återställer den tidigare layouten. Plasma startas om…"
 
-#: src/services/LayoutService.cpp:556
+#: src/services/LayoutService.cpp:553
 #, kde-format
 msgid "Previous layout restored."
 msgstr "Den tidigare layouten har återställts."
 
-#: src/services/LayoutService.cpp:557
+#: src/services/LayoutService.cpp:554
 #, kde-format
 msgid "Could not restore the previous layout."
 msgstr "Kunde inte återställa den tidigare layouten."
@@ -1785,7 +1785,7 @@ msgstr "Misslyckades: %1"
 msgid "Could not start Flatpak."
 msgstr "Kunde inte starta Flatpak."
 
-#: src/services/StartupPreference.cpp:75 src/services/StartupPreference.cpp:92
+#: src/services/StartupPreference.cpp:95 src/services/StartupPreference.cpp:112
 #, kde-format
 msgid "Could not change the startup preference."
 msgstr "Kunde inte ändra startinställningen."

@@ -1,3 +1,15 @@
+mainuan-welcome (1.2.0) resolute; urgency=medium
+
+  * Abre sozinho só no primeiro login: a primeira abertura pelo autostart
+    desmarca "Mostrar esta tela ao iniciar o sistema" e grava um marcador
+    (~/.config/mainuan-welcome/first-login-shown). Quem marcar a opção de
+    novo continua vendo o Welcome em todo login. Antes, o Welcome (cerca de
+    160 MiB) abria em todo login até o usuário desmarcar.
+  * As páginas são construídas na primeira vez que aparecem, não todas ao
+    abrir a janela.
+
+ -- ruscher <rruscher@gmail.com>  Sun, 13 Dec 2026 20:45:00 -0300
+
 mainuan-welcome (1.1.3) resolute; urgency=medium
 
   * Padroniza a espessura dos painéis em 40 px nos sete layouts e reaplica

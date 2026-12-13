@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: mainuan-welcome\n"
 "Report-Msgid-Bugs-To: https://github.com/mainuan/build/issues\n"
-"POT-Creation-Date: 2026-11-19 01:53-0300\n"
+"POT-Creation-Date: 2026-12-13 20:39-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -43,12 +43,12 @@ msgctxt "@title navigation page"
 msgid "Appearance"
 msgstr ""
 
-#: qml/Main.qml:83 qml/Main.qml:207
+#: qml/Main.qml:83 qml/Main.qml:216
 msgctxt "@title navigation page"
 msgid "Office"
 msgstr ""
 
-#: qml/Main.qml:84 qml/Main.qml:208
+#: qml/Main.qml:84 qml/Main.qml:220
 msgctxt "@title navigation page"
 msgid "Browsers"
 msgstr ""
@@ -77,11 +77,11 @@ msgstr ""
 msgid "Opens this screen automatically when you log in to your session"
 msgstr ""
 
-#: qml/Main.qml:207
+#: qml/Main.qml:216
 msgid "Install productivity tools or open online services."
 msgstr ""
 
-#: qml/Main.qml:208
+#: qml/Main.qml:220
 msgid "Choose your preferred browser to surf the web."
 msgstr ""
 
@@ -1691,7 +1691,7 @@ msgstr ""
 msgid "Could not start Flatpak."
 msgstr ""
 
-#: src/services/StartupPreference.cpp:75 src/services/StartupPreference.cpp:92
+#: src/services/StartupPreference.cpp:95 src/services/StartupPreference.cpp:112
 #, kde-format
 msgid "Could not change the startup preference."
 msgstr ""

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: mainuan-welcome\n"
 "Report-Msgid-Bugs-To: https://github.com/mainuan/build/issues\n"
-"POT-Creation-Date: 2026-11-19 01:53-0300\n"
+"POT-Creation-Date: 2026-12-13 20:39-0300\n"
 "PO-Revision-Date: 2026-11-16 12:18-0300\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: ro <https://github.com/mainuan>\n"
@@ -50,12 +50,12 @@ msgstr "Aspect"
 # reviewed: 'Birou' na barra lateral colide com 'birou' = Desktop usado na
 # página Aparência ('Aranjamentul biroului'); 'Birotică' é o termo romeno para
 # aplicativos de escritório e é curto
-#: qml/Main.qml:83 qml/Main.qml:207
+#: qml/Main.qml:83 qml/Main.qml:216
 msgctxt "@title navigation page"
 msgid "Office"
 msgstr "Birotică"
 
-#: qml/Main.qml:84 qml/Main.qml:208
+#: qml/Main.qml:84 qml/Main.qml:220
 msgctxt "@title navigation page"
 msgid "Browsers"
 msgstr "Navigatoare"
@@ -84,12 +84,12 @@ msgstr "Afișează acest ecran la pornirea sistemului"
 msgid "Opens this screen automatically when you log in to your session"
 msgstr "Deschide automat acest ecran când vă autentificați în sesiune"
 
-#: qml/Main.qml:207
+#: qml/Main.qml:216
 msgid "Install productivity tools or open online services."
 msgstr ""
 "Instalați instrumente de productivitate sau deschideți servicii online."
 
-#: qml/Main.qml:208
+#: qml/Main.qml:220
 msgid "Choose your preferred browser to surf the web."
 msgstr "Alegeți navigatorul preferat pentru a naviga pe web."
 
@@ -1600,7 +1600,7 @@ msgctxt "@info %1 is an application or component name"
 msgid "Could not open %1."
 msgstr "%1 nu a putut fi deschis."
 
-#: src/services/LayoutService.cpp:36 src/services/LayoutService.cpp:409
+#: src/services/LayoutService.cpp:36 src/services/LayoutService.cpp:406
 #, kde-format
 msgid "Invalid layout."
 msgstr "Aranjament nevalid."
@@ -1679,53 +1679,53 @@ msgctxt "desktop layout name"
 msgid "Tiling"
 msgstr "Mozaic"
 
-#: src/services/LayoutService.cpp:394
+#: src/services/LayoutService.cpp:391
 #, kde-format
 msgid "Could not measure the layout segments."
 msgstr "Segmentele aranjamentului nu au putut fi măsurate."
 
-#: src/services/LayoutService.cpp:400
+#: src/services/LayoutService.cpp:397
 #, kde-format
 msgid "The segments did not settle without overlapping on this screen."
 msgstr "Segmentele nu s-au putut așeza fără suprapunere pe acest ecran."
 
-#: src/services/LayoutService.cpp:416
+#: src/services/LayoutService.cpp:413
 #, kde-format
 msgid "Plasma did not respond; open the Welcome inside a KDE Plasma session."
 msgstr ""
 "Plasma nu a răspuns; deschideți aplicația de bun venit într-o sesiune KDE "
 "Plasma."
 
-#: src/services/LayoutService.cpp:423
+#: src/services/LayoutService.cpp:420
 #, kde-format
 msgid "Checking the launcher of the %1 layout…"
 msgstr "Se verifică lansatorul aranjamentului %1…"
 
-#: src/services/LayoutService.cpp:426
+#: src/services/LayoutService.cpp:423
 #, kde-format
 msgid "Could not load the layout scripts; nothing was changed."
 msgstr ""
 "Scripturile aranjamentului nu au putut fi încărcate; nu s-a modificat nimic."
 
-#: src/services/LayoutService.cpp:437
+#: src/services/LayoutService.cpp:434
 #, kde-format
 msgid "Could not save a copy of the current layout; nothing was changed."
 msgstr ""
 "Nu s-a putut salva o copie a aranjamentului curent; nu s-a modificat nimic."
 
-#: src/services/LayoutService.cpp:440
+#: src/services/LayoutService.cpp:437
 #, kde-format
 msgid "Applying the %1 layout…"
 msgstr "Se aplică aranjamentul %1…"
 
 #. i18n: %1 is a complete sentence explaining why the layout failed.
-#: src/services/LayoutService.cpp:445
+#: src/services/LayoutService.cpp:442
 #, kde-format
 msgid "%1 The previous layout was restored."
 msgstr "%1 Aranjamentul anterior a fost restaurat."
 
 #. i18n: “Restore Previous Layout” is the button on the Appearance page.
-#: src/services/LayoutService.cpp:447
+#: src/services/LayoutService.cpp:444
 #, kde-format
 msgid "%1 Could not restore automatically; use “Restore Previous Layout”."
 msgstr ""
@@ -1733,22 +1733,22 @@ msgstr ""
 "aranjamentul anterior”."
 
 #. i18n: %2 is the raw error reported by Plasma.
-#: src/services/LayoutService.cpp:459
+#: src/services/LayoutService.cpp:456
 #, kde-format
 msgid "Could not apply the %1 layout (%2)."
 msgstr "Aranjamentul %1 nu a putut fi aplicat (%2)."
 
-#: src/services/LayoutService.cpp:469
+#: src/services/LayoutService.cpp:466
 #, kde-format
 msgid "The %1 layout was not completed."
 msgstr "Aranjamentul %1 nu a fost finalizat."
 
-#: src/services/LayoutService.cpp:474
+#: src/services/LayoutService.cpp:471
 #, kde-format
 msgid "%1 layout applied."
 msgstr "Aranjamentul %1 a fost aplicat."
 
-#: src/services/LayoutService.cpp:478
+#: src/services/LayoutService.cpp:475
 #, kde-format
 msgid ""
 "%1 layout applied. Drag windows while holding Shift to snap them into the "
@@ -1757,23 +1757,23 @@ msgstr ""
 "Aranjamentul %1 a fost aplicat. Trageți ferestrele ținând apăsat Shift "
 "pentru a le fixa în dale."
 
-#: src/services/LayoutService.cpp:479
+#: src/services/LayoutService.cpp:476
 #, kde-format
 msgid "%1 layout applied, but the KWin tiles could not be configured."
 msgstr ""
 "Aranjamentul %1 a fost aplicat, dar dalele KWin nu au putut fi configurate."
 
-#: src/services/LayoutService.cpp:554
+#: src/services/LayoutService.cpp:551
 #, kde-format
 msgid "Restoring the previous layout; Plasma will be restarted…"
 msgstr "Se restaurează aranjamentul anterior; Plasma va fi repornit…"
 
-#: src/services/LayoutService.cpp:556
+#: src/services/LayoutService.cpp:553
 #, kde-format
 msgid "Previous layout restored."
 msgstr "Aranjamentul anterior a fost restaurat."
 
-#: src/services/LayoutService.cpp:557
+#: src/services/LayoutService.cpp:554
 #, kde-format
 msgid "Could not restore the previous layout."
 msgstr "Aranjamentul anterior nu a putut fi restaurat."
@@ -1820,7 +1820,7 @@ msgstr "Eșuat: %1"
 msgid "Could not start Flatpak."
 msgstr "Flatpak nu a putut fi pornit."
 
-#: src/services/StartupPreference.cpp:75 src/services/StartupPreference.cpp:92
+#: src/services/StartupPreference.cpp:95 src/services/StartupPreference.cpp:112
 #, kde-format
 msgid "Could not change the startup preference."
 msgstr "Preferința de pornire nu a putut fi modificată."

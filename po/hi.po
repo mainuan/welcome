@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: mainuan-welcome\n"
 "Report-Msgid-Bugs-To: https://github.com/mainuan/build/issues\n"
-"POT-Creation-Date: 2026-11-19 01:53-0300\n"
+"POT-Creation-Date: 2026-12-13 20:39-0300\n"
 "PO-Revision-Date: 2026-11-16 11:52-0300\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: hi <https://github.com/mainuan>\n"
@@ -47,12 +47,12 @@ msgctxt "@title navigation page"
 msgid "Appearance"
 msgstr "दिखावट"
 
-#: qml/Main.qml:83 qml/Main.qml:207
+#: qml/Main.qml:83 qml/Main.qml:216
 msgctxt "@title navigation page"
 msgid "Office"
 msgstr "ऑफ़िस"
 
-#: qml/Main.qml:84 qml/Main.qml:208
+#: qml/Main.qml:84 qml/Main.qml:220
 msgctxt "@title navigation page"
 msgid "Browsers"
 msgstr "ब्राउज़र"
@@ -81,11 +81,11 @@ msgstr "सिस्टम शुरू होने पर यह स्क्�
 msgid "Opens this screen automatically when you log in to your session"
 msgstr "सत्र में लॉग इन करने पर यह स्क्रीन अपने-आप खुलती है"
 
-#: qml/Main.qml:207
+#: qml/Main.qml:216
 msgid "Install productivity tools or open online services."
 msgstr "उत्पादकता टूल स्थापित करें या ऑनलाइन सेवाएँ खोलें।"
 
-#: qml/Main.qml:208
+#: qml/Main.qml:220
 msgid "Choose your preferred browser to surf the web."
 msgstr "वेब ब्राउज़ करने के लिए अपना पसंदीदा ब्राउज़र चुनें।"
 
@@ -1539,7 +1539,7 @@ msgctxt "@info %1 is an application or component name"
 msgid "Could not open %1."
 msgstr "%1 नहीं खोला जा सका।"
 
-#: src/services/LayoutService.cpp:36 src/services/LayoutService.cpp:409
+#: src/services/LayoutService.cpp:36 src/services/LayoutService.cpp:406
 #, kde-format
 msgid "Invalid layout."
 msgstr "अमान्य लेआउट।"
@@ -1614,73 +1614,73 @@ msgctxt "desktop layout name"
 msgid "Tiling"
 msgstr "टाइलिंग"
 
-#: src/services/LayoutService.cpp:394
+#: src/services/LayoutService.cpp:391
 #, kde-format
 msgid "Could not measure the layout segments."
 msgstr "लेआउट के खंडों को मापा नहीं जा सका।"
 
-#: src/services/LayoutService.cpp:400
+#: src/services/LayoutService.cpp:397
 #, kde-format
 msgid "The segments did not settle without overlapping on this screen."
 msgstr "इस स्क्रीन पर खंड बिना एक-दूसरे पर चढ़े व्यवस्थित नहीं हो सके।"
 
 # reviewed: bare स्वागत reads as 'the greeting'; use the app name Mainuan
 # स्वागत
-#: src/services/LayoutService.cpp:416
+#: src/services/LayoutService.cpp:413
 #, kde-format
 msgid "Plasma did not respond; open the Welcome inside a KDE Plasma session."
 msgstr "Plasma ने जवाब नहीं दिया; Mainuan स्वागत को KDE Plasma सत्र के भीतर खोलें।"
 
-#: src/services/LayoutService.cpp:423
+#: src/services/LayoutService.cpp:420
 #, kde-format
 msgid "Checking the launcher of the %1 layout…"
 msgstr "%1 लेआउट के लॉन्चर की जाँच की जा रही है…"
 
-#: src/services/LayoutService.cpp:426
+#: src/services/LayoutService.cpp:423
 #, kde-format
 msgid "Could not load the layout scripts; nothing was changed."
 msgstr "लेआउट स्क्रिप्ट लोड नहीं की जा सकीं; कुछ भी नहीं बदला गया।"
 
-#: src/services/LayoutService.cpp:437
+#: src/services/LayoutService.cpp:434
 #, kde-format
 msgid "Could not save a copy of the current layout; nothing was changed."
 msgstr "वर्तमान लेआउट की प्रति सहेजी नहीं जा सकी; कुछ भी नहीं बदला गया।"
 
-#: src/services/LayoutService.cpp:440
+#: src/services/LayoutService.cpp:437
 #, kde-format
 msgid "Applying the %1 layout…"
 msgstr "%1 लेआउट लागू किया जा रहा है…"
 
 #. i18n: %1 is a complete sentence explaining why the layout failed.
-#: src/services/LayoutService.cpp:445
+#: src/services/LayoutService.cpp:442
 #, kde-format
 msgid "%1 The previous layout was restored."
 msgstr "%1 पिछला लेआउट पुनर्स्थापित कर दिया गया।"
 
 #. i18n: “Restore Previous Layout” is the button on the Appearance page.
-#: src/services/LayoutService.cpp:447
+#: src/services/LayoutService.cpp:444
 #, kde-format
 msgid "%1 Could not restore automatically; use “Restore Previous Layout”."
 msgstr ""
 "%1 अपने-आप पुनर्स्थापित नहीं किया जा सका; “पिछला लेआउट पुनर्स्थापित करें” का उपयोग करें।"
 
 #. i18n: %2 is the raw error reported by Plasma.
-#: src/services/LayoutService.cpp:459
+#: src/services/LayoutService.cpp:456
 #, kde-format
 msgid "Could not apply the %1 layout (%2)."
 msgstr "%1 लेआउट लागू नहीं किया जा सका (%2)।"
 
-#: src/services/LayoutService.cpp:469
+#: src/services/LayoutService.cpp:466
 #, kde-format
 msgid "The %1 layout was not completed."
 msgstr "%1 लेआउट पूरा नहीं हुआ।"
 
-#: src/services/LayoutService.cpp:474
+#: src/services/LayoutService.cpp:471
 #, kde-format
 msgid "%1 layout applied."
 msgstr "%1 लेआउट लागू किया गया।"
 
-#: src/services/LayoutService.cpp:478
+#: src/services/LayoutService.cpp:475
 #, kde-format
 msgid ""
 "%1 layout applied. Drag windows while holding Shift to snap them into the "
@@ -1688,22 +1688,22 @@ msgid ""
 msgstr ""
 "%1 लेआउट लागू किया गया। विंडो को टाइलों में जमाने के लिए Shift दबाकर रखते हुए खींचें।"
 
-#: src/services/LayoutService.cpp:479
+#: src/services/LayoutService.cpp:476
 #, kde-format
 msgid "%1 layout applied, but the KWin tiles could not be configured."
 msgstr "%1 लेआउट लागू किया गया, लेकिन KWin टाइलें कॉन्फ़िगर नहीं की जा सकीं।"
 
-#: src/services/LayoutService.cpp:554
+#: src/services/LayoutService.cpp:551
 #, kde-format
 msgid "Restoring the previous layout; Plasma will be restarted…"
 msgstr "पिछला लेआउट पुनर्स्थापित किया जा रहा है; Plasma पुनः आरंभ होगा…"
 
-#: src/services/LayoutService.cpp:556
+#: src/services/LayoutService.cpp:553
 #, kde-format
 msgid "Previous layout restored."
 msgstr "पिछला लेआउट पुनर्स्थापित किया गया।"
 
-#: src/services/LayoutService.cpp:557
+#: src/services/LayoutService.cpp:554
 #, kde-format
 msgid "Could not restore the previous layout."
 msgstr "पिछला लेआउट पुनर्स्थापित नहीं किया जा सका।"
@@ -1750,7 +1750,7 @@ msgstr "विफल: %1"
 msgid "Could not start Flatpak."
 msgstr "Flatpak शुरू नहीं किया जा सका।"
 
-#: src/services/StartupPreference.cpp:75 src/services/StartupPreference.cpp:92
+#: src/services/StartupPreference.cpp:95 src/services/StartupPreference.cpp:112
 #, kde-format
 msgid "Could not change the startup preference."
 msgstr "स्टार्टअप की वरीयता बदली नहीं जा सकी।"

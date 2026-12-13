@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: mainuan-welcome\n"
 "Report-Msgid-Bugs-To: https://github.com/mainuan/build/issues\n"
-"POT-Creation-Date: 2026-11-19 01:53-0300\n"
+"POT-Creation-Date: 2026-12-13 20:39-0300\n"
 "PO-Revision-Date: 2026-11-16 12:18-0300\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: he <https://github.com/mainuan>\n"
@@ -43,12 +43,12 @@ msgctxt "@title navigation page"
 msgid "Appearance"
 msgstr "מראה"
 
-#: qml/Main.qml:83 qml/Main.qml:207
+#: qml/Main.qml:83 qml/Main.qml:216
 msgctxt "@title navigation page"
 msgid "Office"
 msgstr "משרד"
 
-#: qml/Main.qml:84 qml/Main.qml:208
+#: qml/Main.qml:84 qml/Main.qml:220
 msgctxt "@title navigation page"
 msgid "Browsers"
 msgstr "דפדפנים"
@@ -77,11 +77,11 @@ msgstr "הצגת מסך זה בהפעלת המערכת"
 msgid "Opens this screen automatically when you log in to your session"
 msgstr "פתיחת מסך זה אוטומטית בכניסה להפעלה שלך"
 
-#: qml/Main.qml:207
+#: qml/Main.qml:216
 msgid "Install productivity tools or open online services."
 msgstr "התקנת כלי פרודוקטיביות או פתיחת שירותים מקוונים."
 
-#: qml/Main.qml:208
+#: qml/Main.qml:220
 msgid "Choose your preferred browser to surf the web."
 msgstr "בחירת הדפדפן המועדף עליך לגלישה באינטרנט."
 
@@ -1522,7 +1522,7 @@ msgctxt "@info %1 is an application or component name"
 msgid "Could not open %1."
 msgstr "לא ניתן לפתוח את %1."
 
-#: src/services/LayoutService.cpp:36 src/services/LayoutService.cpp:409
+#: src/services/LayoutService.cpp:36 src/services/LayoutService.cpp:406
 #, kde-format
 msgid "Invalid layout."
 msgstr "פריסה שגויה."
@@ -1597,70 +1597,70 @@ msgctxt "desktop layout name"
 msgid "Tiling"
 msgstr "ריצוף"
 
-#: src/services/LayoutService.cpp:394
+#: src/services/LayoutService.cpp:391
 #, kde-format
 msgid "Could not measure the layout segments."
 msgstr "לא ניתן למדוד את מקטעי הפריסה."
 
-#: src/services/LayoutService.cpp:400
+#: src/services/LayoutService.cpp:397
 #, kde-format
 msgid "The segments did not settle without overlapping on this screen."
 msgstr "המקטעים לא התייצבו ללא חפיפה במסך זה."
 
-#: src/services/LayoutService.cpp:416
+#: src/services/LayoutService.cpp:413
 #, kde-format
 msgid "Plasma did not respond; open the Welcome inside a KDE Plasma session."
 msgstr "Plasma לא הגיב; יש לפתוח את יישום קבלת הפנים בתוך הפעלת KDE Plasma."
 
-#: src/services/LayoutService.cpp:423
+#: src/services/LayoutService.cpp:420
 #, kde-format
 msgid "Checking the launcher of the %1 layout…"
 msgstr "מתבצעת בדיקה של המשגר של הפריסה %1…"
 
-#: src/services/LayoutService.cpp:426
+#: src/services/LayoutService.cpp:423
 #, kde-format
 msgid "Could not load the layout scripts; nothing was changed."
 msgstr "לא ניתן לטעון את הסקריפטים של הפריסה; דבר לא השתנה."
 
-#: src/services/LayoutService.cpp:437
+#: src/services/LayoutService.cpp:434
 #, kde-format
 msgid "Could not save a copy of the current layout; nothing was changed."
 msgstr "לא ניתן לשמור עותק של הפריסה הנוכחית; דבר לא השתנה."
 
-#: src/services/LayoutService.cpp:440
+#: src/services/LayoutService.cpp:437
 #, kde-format
 msgid "Applying the %1 layout…"
 msgstr "מתבצעת החלה של הפריסה %1…"
 
 #. i18n: %1 is a complete sentence explaining why the layout failed.
-#: src/services/LayoutService.cpp:445
+#: src/services/LayoutService.cpp:442
 #, kde-format
 msgid "%1 The previous layout was restored."
 msgstr "%1 הפריסה הקודמת שוחזרה."
 
 #. i18n: “Restore Previous Layout” is the button on the Appearance page.
-#: src/services/LayoutService.cpp:447
+#: src/services/LayoutService.cpp:444
 #, kde-format
 msgid "%1 Could not restore automatically; use “Restore Previous Layout”."
 msgstr "%1 לא ניתן לשחזר אוטומטית; יש להשתמש ב„שחזור הפריסה הקודמת”."
 
 #. i18n: %2 is the raw error reported by Plasma.
-#: src/services/LayoutService.cpp:459
+#: src/services/LayoutService.cpp:456
 #, kde-format
 msgid "Could not apply the %1 layout (%2)."
 msgstr "לא ניתן להחיל את הפריסה %1 (%2)."
 
-#: src/services/LayoutService.cpp:469
+#: src/services/LayoutService.cpp:466
 #, kde-format
 msgid "The %1 layout was not completed."
 msgstr "הפריסה %1 לא הושלמה."
 
-#: src/services/LayoutService.cpp:474
+#: src/services/LayoutService.cpp:471
 #, kde-format
 msgid "%1 layout applied."
 msgstr "הפריסה %1 הוחלה."
 
-#: src/services/LayoutService.cpp:478
+#: src/services/LayoutService.cpp:475
 #, kde-format
 msgid ""
 "%1 layout applied. Drag windows while holding Shift to snap them into the "
@@ -1668,22 +1668,22 @@ msgid ""
 msgstr ""
 "הפריסה %1 הוחלה. יש לגרור חלונות תוך לחיצה על Shift כדי להצמיד אותם לאריחים."
 
-#: src/services/LayoutService.cpp:479
+#: src/services/LayoutService.cpp:476
 #, kde-format
 msgid "%1 layout applied, but the KWin tiles could not be configured."
 msgstr "הפריסה %1 הוחלה, אך לא ניתן היה להגדיר את האריחים של KWin."
 
-#: src/services/LayoutService.cpp:554
+#: src/services/LayoutService.cpp:551
 #, kde-format
 msgid "Restoring the previous layout; Plasma will be restarted…"
 msgstr "מתבצע שחזור של הפריסה הקודמת; Plasma יופעל מחדש…"
 
-#: src/services/LayoutService.cpp:556
+#: src/services/LayoutService.cpp:553
 #, kde-format
 msgid "Previous layout restored."
 msgstr "הפריסה הקודמת שוחזרה."
 
-#: src/services/LayoutService.cpp:557
+#: src/services/LayoutService.cpp:554
 #, kde-format
 msgid "Could not restore the previous layout."
 msgstr "לא ניתן לשחזר את הפריסה הקודמת."
@@ -1730,7 +1730,7 @@ msgstr "נכשל: %1"
 msgid "Could not start Flatpak."
 msgstr "לא ניתן להפעיל את Flatpak."
 
-#: src/services/StartupPreference.cpp:75 src/services/StartupPreference.cpp:92
+#: src/services/StartupPreference.cpp:95 src/services/StartupPreference.cpp:112
 #, kde-format
 msgid "Could not change the startup preference."
 msgstr "לא ניתן לשנות את העדפת ההפעלה עם עליית המערכת."

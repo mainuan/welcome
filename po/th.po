@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: mainuan-welcome\n"
 "Report-Msgid-Bugs-To: https://github.com/mainuan/build/issues\n"
-"POT-Creation-Date: 2026-11-19 01:53-0300\n"
+"POT-Creation-Date: 2026-12-13 20:39-0300\n"
 "PO-Revision-Date: 2026-11-16 12:18-0300\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: th <https://github.com/mainuan>\n"
@@ -42,12 +42,12 @@ msgctxt "@title navigation page"
 msgid "Appearance"
 msgstr "รูปลักษณ์"
 
-#: qml/Main.qml:83 qml/Main.qml:207
+#: qml/Main.qml:83 qml/Main.qml:216
 msgctxt "@title navigation page"
 msgid "Office"
 msgstr "สำนักงาน"
 
-#: qml/Main.qml:84 qml/Main.qml:208
+#: qml/Main.qml:84 qml/Main.qml:220
 msgctxt "@title navigation page"
 msgid "Browsers"
 msgstr "เบราว์เซอร์"
@@ -76,11 +76,11 @@ msgstr "แสดงหน้าจอนี้เมื่อเริ่มร
 msgid "Opens this screen automatically when you log in to your session"
 msgstr "เปิดหน้าจอนี้โดยอัตโนมัติเมื่อคุณเข้าสู่เซสชัน"
 
-#: qml/Main.qml:207
+#: qml/Main.qml:216
 msgid "Install productivity tools or open online services."
 msgstr "ติดตั้งเครื่องมือเพิ่มประสิทธิภาพการทำงานหรือเปิดบริการออนไลน์"
 
-#: qml/Main.qml:208
+#: qml/Main.qml:220
 msgid "Choose your preferred browser to surf the web."
 msgstr "เลือกเบราว์เซอร์ที่คุณชอบเพื่อท่องเว็บ"
 
@@ -1515,7 +1515,7 @@ msgctxt "@info %1 is an application or component name"
 msgid "Could not open %1."
 msgstr "ไม่สามารถเปิด %1"
 
-#: src/services/LayoutService.cpp:36 src/services/LayoutService.cpp:409
+#: src/services/LayoutService.cpp:36 src/services/LayoutService.cpp:406
 #, kde-format
 msgid "Invalid layout."
 msgstr "การจัดวางไม่ถูกต้อง"
@@ -1590,92 +1590,92 @@ msgctxt "desktop layout name"
 msgid "Tiling"
 msgstr "จัดเรียงแบบไทล์"
 
-#: src/services/LayoutService.cpp:394
+#: src/services/LayoutService.cpp:391
 #, kde-format
 msgid "Could not measure the layout segments."
 msgstr "ไม่สามารถวัดส่วนต่าง ๆ ของการจัดวาง"
 
-#: src/services/LayoutService.cpp:400
+#: src/services/LayoutService.cpp:397
 #, kde-format
 msgid "The segments did not settle without overlapping on this screen."
 msgstr "ส่วนต่าง ๆ ไม่สามารถจัดวางโดยไม่ซ้อนทับกันบนหน้าจอนี้"
 
-#: src/services/LayoutService.cpp:416
+#: src/services/LayoutService.cpp:413
 #, kde-format
 msgid "Plasma did not respond; open the Welcome inside a KDE Plasma session."
 msgstr "Plasma ไม่ตอบสนอง โปรดเปิดแอปต้อนรับภายในเซสชัน KDE Plasma"
 
-#: src/services/LayoutService.cpp:423
+#: src/services/LayoutService.cpp:420
 #, kde-format
 msgid "Checking the launcher of the %1 layout…"
 msgstr "กำลังตรวจสอบตัวเรียกใช้ของการจัดวาง %1…"
 
-#: src/services/LayoutService.cpp:426
+#: src/services/LayoutService.cpp:423
 #, kde-format
 msgid "Could not load the layout scripts; nothing was changed."
 msgstr "ไม่สามารถโหลดสคริปต์การจัดวาง ไม่มีการเปลี่ยนแปลงใด ๆ"
 
-#: src/services/LayoutService.cpp:437
+#: src/services/LayoutService.cpp:434
 #, kde-format
 msgid "Could not save a copy of the current layout; nothing was changed."
 msgstr "ไม่สามารถบันทึกสำเนาการจัดวางปัจจุบัน ไม่มีการเปลี่ยนแปลงใด ๆ"
 
-#: src/services/LayoutService.cpp:440
+#: src/services/LayoutService.cpp:437
 #, kde-format
 msgid "Applying the %1 layout…"
 msgstr "กำลังใช้การจัดวาง %1…"
 
 #. i18n: %1 is a complete sentence explaining why the layout failed.
-#: src/services/LayoutService.cpp:445
+#: src/services/LayoutService.cpp:442
 #, kde-format
 msgid "%1 The previous layout was restored."
 msgstr "%1 คืนค่าการจัดวางก่อนหน้าแล้ว"
 
 #. i18n: “Restore Previous Layout” is the button on the Appearance page.
-#: src/services/LayoutService.cpp:447
+#: src/services/LayoutService.cpp:444
 #, kde-format
 msgid "%1 Could not restore automatically; use “Restore Previous Layout”."
 msgstr "%1 ไม่สามารถคืนค่าโดยอัตโนมัติ โปรดใช้ “คืนค่าการจัดวางก่อนหน้า”"
 
 #. i18n: %2 is the raw error reported by Plasma.
-#: src/services/LayoutService.cpp:459
+#: src/services/LayoutService.cpp:456
 #, kde-format
 msgid "Could not apply the %1 layout (%2)."
 msgstr "ไม่สามารถใช้การจัดวาง %1 (%2)"
 
-#: src/services/LayoutService.cpp:469
+#: src/services/LayoutService.cpp:466
 #, kde-format
 msgid "The %1 layout was not completed."
 msgstr "การจัดวาง %1 ไม่เสร็จสมบูรณ์"
 
-#: src/services/LayoutService.cpp:474
+#: src/services/LayoutService.cpp:471
 #, kde-format
 msgid "%1 layout applied."
 msgstr "ใช้การจัดวาง %1 แล้ว"
 
-#: src/services/LayoutService.cpp:478
+#: src/services/LayoutService.cpp:475
 #, kde-format
 msgid ""
 "%1 layout applied. Drag windows while holding Shift to snap them into the "
 "tiles."
 msgstr "ใช้การจัดวาง %1 แล้ว ลากหน้าต่างขณะกด Shift ค้างไว้เพื่อจัดให้เข้ากับไทล์"
 
-#: src/services/LayoutService.cpp:479
+#: src/services/LayoutService.cpp:476
 #, kde-format
 msgid "%1 layout applied, but the KWin tiles could not be configured."
 msgstr "ใช้การจัดวาง %1 แล้ว แต่ไม่สามารถกำหนดค่าไทล์ของ KWin"
 
-#: src/services/LayoutService.cpp:554
+#: src/services/LayoutService.cpp:551
 #, kde-format
 msgid "Restoring the previous layout; Plasma will be restarted…"
 msgstr "กำลังคืนค่าการจัดวางก่อนหน้า Plasma จะเริ่มใหม่…"
 
-#: src/services/LayoutService.cpp:556
+#: src/services/LayoutService.cpp:553
 #, kde-format
 msgid "Previous layout restored."
 msgstr "คืนค่าการจัดวางก่อนหน้าแล้ว"
 
-#: src/services/LayoutService.cpp:557
+#: src/services/LayoutService.cpp:554
 #, kde-format
 msgid "Could not restore the previous layout."
 msgstr "ไม่สามารถคืนค่าการจัดวางก่อนหน้า"
@@ -1722,7 +1722,7 @@ msgstr "ล้มเหลว: %1"
 msgid "Could not start Flatpak."
 msgstr "ไม่สามารถเริ่ม Flatpak"
 
-#: src/services/StartupPreference.cpp:75 src/services/StartupPreference.cpp:92
+#: src/services/StartupPreference.cpp:95 src/services/StartupPreference.cpp:112
 #, kde-format
 msgid "Could not change the startup preference."
 msgstr "ไม่สามารถเปลี่ยนการตั้งค่าการเริ่มต้นระบบ"

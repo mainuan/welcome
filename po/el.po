@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: mainuan-welcome\n"
 "Report-Msgid-Bugs-To: https://github.com/mainuan/build/issues\n"
-"POT-Creation-Date: 2026-11-19 01:53-0300\n"
+"POT-Creation-Date: 2026-12-13 20:39-0300\n"
 "PO-Revision-Date: 2026-11-16 12:18-0300\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: el <https://github.com/mainuan>\n"
@@ -46,12 +46,12 @@ msgctxt "@title navigation page"
 msgid "Appearance"
 msgstr "Εμφάνιση"
 
-#: qml/Main.qml:83 qml/Main.qml:207
+#: qml/Main.qml:83 qml/Main.qml:216
 msgctxt "@title navigation page"
 msgid "Office"
 msgstr "Γραφείο"
 
-#: qml/Main.qml:84 qml/Main.qml:208
+#: qml/Main.qml:84 qml/Main.qml:220
 msgctxt "@title navigation page"
 msgid "Browsers"
 msgstr "Περιηγητές"
@@ -80,12 +80,12 @@ msgstr "Εμφάνιση αυτής της οθόνης κατά την εκκί
 msgid "Opens this screen automatically when you log in to your session"
 msgstr "Ανοίγει αυτόματα αυτή την οθόνη όταν συνδέεστε στη συνεδρία σας"
 
-#: qml/Main.qml:207
+#: qml/Main.qml:216
 msgid "Install productivity tools or open online services."
 msgstr ""
 "Εγκαταστήστε εργαλεία παραγωγικότητας ή ανοίξτε διαδικτυακές υπηρεσίες."
 
-#: qml/Main.qml:208
+#: qml/Main.qml:220
 msgid "Choose your preferred browser to surf the web."
 msgstr "Επιλέξτε τον προτιμώμενο περιηγητή σας για να περιηγηθείτε στον ιστό."
 
@@ -1603,7 +1603,7 @@ msgctxt "@info %1 is an application or component name"
 msgid "Could not open %1."
 msgstr "Δεν ήταν δυνατό το άνοιγμα του %1."
 
-#: src/services/LayoutService.cpp:36 src/services/LayoutService.cpp:409
+#: src/services/LayoutService.cpp:36 src/services/LayoutService.cpp:406
 #, kde-format
 msgid "Invalid layout."
 msgstr "Μη έγκυρη διάταξη."
@@ -1683,55 +1683,55 @@ msgctxt "desktop layout name"
 msgid "Tiling"
 msgstr "Παράθεση"
 
-#: src/services/LayoutService.cpp:394
+#: src/services/LayoutService.cpp:391
 #, kde-format
 msgid "Could not measure the layout segments."
 msgstr "Δεν ήταν δυνατή η μέτρηση των τμημάτων της διάταξης."
 
-#: src/services/LayoutService.cpp:400
+#: src/services/LayoutService.cpp:397
 #, kde-format
 msgid "The segments did not settle without overlapping on this screen."
 msgstr ""
 "Τα τμήματα δεν μπόρεσαν να τοποθετηθούν χωρίς επικάλυψη σε αυτή την οθόνη."
 
-#: src/services/LayoutService.cpp:416
+#: src/services/LayoutService.cpp:413
 #, kde-format
 msgid "Plasma did not respond; open the Welcome inside a KDE Plasma session."
 msgstr ""
 "Το Plasma δεν απάντησε· ανοίξτε την εφαρμογή καλωσορίσματος μέσα σε συνεδρία "
 "KDE Plasma."
 
-#: src/services/LayoutService.cpp:423
+#: src/services/LayoutService.cpp:420
 #, kde-format
 msgid "Checking the launcher of the %1 layout…"
 msgstr "Έλεγχος του εκκινητή της διάταξης %1…"
 
-#: src/services/LayoutService.cpp:426
+#: src/services/LayoutService.cpp:423
 #, kde-format
 msgid "Could not load the layout scripts; nothing was changed."
 msgstr ""
 "Δεν ήταν δυνατή η φόρτωση των σεναρίων της διάταξης· δεν άλλαξε τίποτα."
 
-#: src/services/LayoutService.cpp:437
+#: src/services/LayoutService.cpp:434
 #, kde-format
 msgid "Could not save a copy of the current layout; nothing was changed."
 msgstr ""
 "Δεν ήταν δυνατή η αποθήκευση αντιγράφου της τρέχουσας διάταξης· δεν άλλαξε "
 "τίποτα."
 
-#: src/services/LayoutService.cpp:440
+#: src/services/LayoutService.cpp:437
 #, kde-format
 msgid "Applying the %1 layout…"
 msgstr "Εφαρμογή της διάταξης %1…"
 
 #. i18n: %1 is a complete sentence explaining why the layout failed.
-#: src/services/LayoutService.cpp:445
+#: src/services/LayoutService.cpp:442
 #, kde-format
 msgid "%1 The previous layout was restored."
 msgstr "%1 Η προηγούμενη διάταξη επαναφέρθηκε."
 
 #. i18n: “Restore Previous Layout” is the button on the Appearance page.
-#: src/services/LayoutService.cpp:447
+#: src/services/LayoutService.cpp:444
 #, kde-format
 msgid "%1 Could not restore automatically; use “Restore Previous Layout”."
 msgstr ""
@@ -1739,22 +1739,22 @@ msgstr ""
 "προηγούμενης διάταξης»."
 
 #. i18n: %2 is the raw error reported by Plasma.
-#: src/services/LayoutService.cpp:459
+#: src/services/LayoutService.cpp:456
 #, kde-format
 msgid "Could not apply the %1 layout (%2)."
 msgstr "Δεν ήταν δυνατή η εφαρμογή της διάταξης %1 (%2)."
 
-#: src/services/LayoutService.cpp:469
+#: src/services/LayoutService.cpp:466
 #, kde-format
 msgid "The %1 layout was not completed."
 msgstr "Η διάταξη %1 δεν ολοκληρώθηκε."
 
-#: src/services/LayoutService.cpp:474
+#: src/services/LayoutService.cpp:471
 #, kde-format
 msgid "%1 layout applied."
 msgstr "Η διάταξη %1 εφαρμόστηκε."
 
-#: src/services/LayoutService.cpp:478
+#: src/services/LayoutService.cpp:475
 #, kde-format
 msgid ""
 "%1 layout applied. Drag windows while holding Shift to snap them into the "
@@ -1763,24 +1763,24 @@ msgstr ""
 "Η διάταξη %1 εφαρμόστηκε. Σύρετε τα παράθυρα κρατώντας πατημένο το Shift για "
 "να τα προσαρτήσετε στις θέσεις παράθεσης."
 
-#: src/services/LayoutService.cpp:479
+#: src/services/LayoutService.cpp:476
 #, kde-format
 msgid "%1 layout applied, but the KWin tiles could not be configured."
 msgstr ""
 "Η διάταξη %1 εφαρμόστηκε, αλλά δεν ήταν δυνατή η διαμόρφωση της παράθεσης "
 "του KWin."
 
-#: src/services/LayoutService.cpp:554
+#: src/services/LayoutService.cpp:551
 #, kde-format
 msgid "Restoring the previous layout; Plasma will be restarted…"
 msgstr "Επαναφορά της προηγούμενης διάταξης· το Plasma θα επανεκκινηθεί…"
 
-#: src/services/LayoutService.cpp:556
+#: src/services/LayoutService.cpp:553
 #, kde-format
 msgid "Previous layout restored."
 msgstr "Η προηγούμενη διάταξη επαναφέρθηκε."
 
-#: src/services/LayoutService.cpp:557
+#: src/services/LayoutService.cpp:554
 #, kde-format
 msgid "Could not restore the previous layout."
 msgstr "Δεν ήταν δυνατή η επαναφορά της προηγούμενης διάταξης."
@@ -1827,7 +1827,7 @@ msgstr "Απέτυχε: %1"
 msgid "Could not start Flatpak."
 msgstr "Δεν ήταν δυνατή η εκκίνηση του Flatpak."
 
-#: src/services/StartupPreference.cpp:75 src/services/StartupPreference.cpp:92
+#: src/services/StartupPreference.cpp:95 src/services/StartupPreference.cpp:112
 #, kde-format
 msgid "Could not change the startup preference."
 msgstr "Δεν ήταν δυνατή η αλλαγή της προτίμησης εκκίνησης."

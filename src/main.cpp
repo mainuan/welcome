@@ -140,6 +140,9 @@ int main(int argc, char *argv[])
     browserModel.setInstallService(&installService);
 
     StartupPreference startupPreference;
+    if (app.arguments().contains(QStringLiteral("--autostart"))) {
+        startupPreference.autostarted();
+    }
     SystemReportService systemReport;
     LayoutService layoutService;
     layoutService.refresh();

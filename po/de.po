@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: mainuan-welcome\n"
 "Report-Msgid-Bugs-To: https://github.com/mainuan/build/issues\n"
-"POT-Creation-Date: 2026-11-19 01:53-0300\n"
+"POT-Creation-Date: 2026-12-13 20:39-0300\n"
 "PO-Revision-Date: 2026-11-16 11:52-0300\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: de <https://github.com/mainuan>\n"
@@ -46,12 +46,12 @@ msgctxt "@title navigation page"
 msgid "Appearance"
 msgstr "Erscheinungsbild"
 
-#: qml/Main.qml:83 qml/Main.qml:207
+#: qml/Main.qml:83 qml/Main.qml:216
 msgctxt "@title navigation page"
 msgid "Office"
 msgstr "Büroprogramme"
 
-#: qml/Main.qml:84 qml/Main.qml:208
+#: qml/Main.qml:84 qml/Main.qml:220
 msgctxt "@title navigation page"
 msgid "Browsers"
 msgstr "Browser"
@@ -82,12 +82,12 @@ msgstr ""
 "Öffnet diesen Bildschirm automatisch, wenn Sie sich bei Ihrer Sitzung "
 "anmelden"
 
-#: qml/Main.qml:207
+#: qml/Main.qml:216
 msgid "Install productivity tools or open online services."
 msgstr ""
 "Installieren Sie Produktivitätswerkzeuge oder öffnen Sie Online-Dienste."
 
-#: qml/Main.qml:208
+#: qml/Main.qml:220
 msgid "Choose your preferred browser to surf the web."
 msgstr "Wählen Sie Ihren bevorzugten Browser zum Surfen im Internet."
 
@@ -1605,7 +1605,7 @@ msgctxt "@info %1 is an application or component name"
 msgid "Could not open %1."
 msgstr "%1 konnte nicht geöffnet werden."
 
-#: src/services/LayoutService.cpp:36 src/services/LayoutService.cpp:409
+#: src/services/LayoutService.cpp:36 src/services/LayoutService.cpp:406
 #, kde-format
 msgid "Invalid layout."
 msgstr "Ungültiges Layout."
@@ -1686,56 +1686,56 @@ msgctxt "desktop layout name"
 msgid "Tiling"
 msgstr "Kacheln"
 
-#: src/services/LayoutService.cpp:394
+#: src/services/LayoutService.cpp:391
 #, kde-format
 msgid "Could not measure the layout segments."
 msgstr "Die Layout-Segmente konnten nicht vermessen werden."
 
-#: src/services/LayoutService.cpp:400
+#: src/services/LayoutService.cpp:397
 #, kde-format
 msgid "The segments did not settle without overlapping on this screen."
 msgstr ""
 "Die Segmente ließen sich auf diesem Bildschirm nicht ohne Überlappung "
 "anordnen."
 
-#: src/services/LayoutService.cpp:416
+#: src/services/LayoutService.cpp:413
 #, kde-format
 msgid "Plasma did not respond; open the Welcome inside a KDE Plasma session."
 msgstr ""
 "Plasma hat nicht reagiert; öffnen Sie das Willkommensfenster in einer KDE-"
 "Plasma-Sitzung."
 
-#: src/services/LayoutService.cpp:423
+#: src/services/LayoutService.cpp:420
 #, kde-format
 msgid "Checking the launcher of the %1 layout…"
 msgstr "Der Starter des Layouts %1 wird geprüft …"
 
-#: src/services/LayoutService.cpp:426
+#: src/services/LayoutService.cpp:423
 #, kde-format
 msgid "Could not load the layout scripts; nothing was changed."
 msgstr ""
 "Die Layout-Skripte konnten nicht geladen werden; es wurde nichts geändert."
 
-#: src/services/LayoutService.cpp:437
+#: src/services/LayoutService.cpp:434
 #, kde-format
 msgid "Could not save a copy of the current layout; nothing was changed."
 msgstr ""
 "Es konnte keine Kopie des aktuellen Layouts gespeichert werden; es wurde "
 "nichts geändert."
 
-#: src/services/LayoutService.cpp:440
+#: src/services/LayoutService.cpp:437
 #, kde-format
 msgid "Applying the %1 layout…"
 msgstr "Das Layout %1 wird angewendet …"
 
 #. i18n: %1 is a complete sentence explaining why the layout failed.
-#: src/services/LayoutService.cpp:445
+#: src/services/LayoutService.cpp:442
 #, kde-format
 msgid "%1 The previous layout was restored."
 msgstr "%1 Das vorherige Layout wurde wiederhergestellt."
 
 #. i18n: “Restore Previous Layout” is the button on the Appearance page.
-#: src/services/LayoutService.cpp:447
+#: src/services/LayoutService.cpp:444
 #, kde-format
 msgid "%1 Could not restore automatically; use “Restore Previous Layout”."
 msgstr ""
@@ -1743,22 +1743,22 @@ msgstr ""
 "„Vorheriges Layout wiederherstellen“."
 
 #. i18n: %2 is the raw error reported by Plasma.
-#: src/services/LayoutService.cpp:459
+#: src/services/LayoutService.cpp:456
 #, kde-format
 msgid "Could not apply the %1 layout (%2)."
 msgstr "Das Layout %1 konnte nicht angewendet werden (%2)."
 
-#: src/services/LayoutService.cpp:469
+#: src/services/LayoutService.cpp:466
 #, kde-format
 msgid "The %1 layout was not completed."
 msgstr "Das Layout %1 wurde nicht abgeschlossen."
 
-#: src/services/LayoutService.cpp:474
+#: src/services/LayoutService.cpp:471
 #, kde-format
 msgid "%1 layout applied."
 msgstr "Layout %1 angewendet."
 
-#: src/services/LayoutService.cpp:478
+#: src/services/LayoutService.cpp:475
 #, kde-format
 msgid ""
 "%1 layout applied. Drag windows while holding Shift to snap them into the "
@@ -1767,25 +1767,25 @@ msgstr ""
 "Layout %1 angewendet. Ziehen Sie Fenster bei gedrückter Umschalttaste, um "
 "sie in die Kacheln einrasten zu lassen."
 
-#: src/services/LayoutService.cpp:479
+#: src/services/LayoutService.cpp:476
 #, kde-format
 msgid "%1 layout applied, but the KWin tiles could not be configured."
 msgstr ""
 "Layout %1 angewendet, aber die KWin-Kacheln konnten nicht eingerichtet "
 "werden."
 
-#: src/services/LayoutService.cpp:554
+#: src/services/LayoutService.cpp:551
 #, kde-format
 msgid "Restoring the previous layout; Plasma will be restarted…"
 msgstr ""
 "Das vorherige Layout wird wiederhergestellt; Plasma wird neu gestartet …"
 
-#: src/services/LayoutService.cpp:556
+#: src/services/LayoutService.cpp:553
 #, kde-format
 msgid "Previous layout restored."
 msgstr "Vorheriges Layout wiederhergestellt."
 
-#: src/services/LayoutService.cpp:557
+#: src/services/LayoutService.cpp:554
 #, kde-format
 msgid "Could not restore the previous layout."
 msgstr "Das vorherige Layout konnte nicht wiederhergestellt werden."
@@ -1832,7 +1832,7 @@ msgstr "Fehlgeschlagen: %1"
 msgid "Could not start Flatpak."
 msgstr "Flatpak konnte nicht gestartet werden."
 
-#: src/services/StartupPreference.cpp:75 src/services/StartupPreference.cpp:92
+#: src/services/StartupPreference.cpp:95 src/services/StartupPreference.cpp:112
 #, kde-format
 msgid "Could not change the startup preference."
 msgstr "Die Einstellung für den Systemstart konnte nicht geändert werden."

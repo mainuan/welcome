@@ -214,6 +214,7 @@ private slots:
     void startupPreferenceDefaultsToShown();
     void startupPreferenceIsStoredPerUser();
     void startupPreferenceReadsPlasmaOverrides();
+    void startupPreferenceShowsOnFirstLoginOnly();
 };
 
 void MainuanTest::initTestCase()
@@ -2274,6 +2275,24 @@ void MainuanTest::startupPreferenceIsStoredPerUser()
 
     preference.setShowAtStartup(true); // no-op
     QCOMPARE(changed.count(), 2);
+}
+
+void MainuanTest::startupPreferenceShowsOnFirstLoginOnly()
+{
+    QTemporaryDir home;
+    StartupPreference preference(nullptr, home.path());
+
+    // First autostarted login: shown now, hidden from the next login on.
+    preference.autostarted();
+    QVERIFY(!preference.showAtStartup());
+    QVERIFY(QFileInfo::exists(preference.firstLoginMarkerPath()));
+    QVERIFY(!StartupPreference(nullptr, home.path()).showAtStartup());
+
+    // A user who ticks the box again keeps the Welcome at every login.
+    preference.setShowAtStartup(true);
+    preference.autostarted();
+    QVERIFY(preference.showAtStartup());
+    QVERIFY(StartupPreference(nullptr, home.path()).showAtStartup());
 }
 
 void MainuanTest::startupPreferenceReadsPlasmaOverrides()
