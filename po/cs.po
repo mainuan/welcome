@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: mainuan-welcome\n"
 "Report-Msgid-Bugs-To: https://github.com/mainuan/build/issues\n"
-"POT-Creation-Date: 2026-12-13 20:39-0300\n"
+"POT-Creation-Date: 2026-12-13 20:53-0300\n"
 "PO-Revision-Date: 2026-11-16 12:18-0300\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: cs <https://github.com/mainuan>\n"
@@ -33,52 +33,52 @@ msgstr ""
 "Před zavřením uvítací aplikace počkejte na dokončení použití nebo obnovení "
 "rozvržení."
 
-#: qml/Main.qml:81 qml/pages/HomePage.qml:23
+#: qml/Main.qml:86 qml/pages/HomePage.qml:23
 msgctxt "@title navigation page"
 msgid "Home"
 msgstr "Domů"
 
-#: qml/Main.qml:82 qml/pages/AppearancePage.qml:23
-#: qml/pages/AppearancePage.qml:38
+#: qml/Main.qml:87 qml/pages/AppearancePage.qml:23
+#: qml/pages/AppearancePage.qml:44
 msgctxt "@title navigation page"
 msgid "Appearance"
 msgstr "Vzhled"
 
-#: qml/Main.qml:83 qml/Main.qml:216
+#: qml/Main.qml:88 qml/Main.qml:217
 msgctxt "@title navigation page"
 msgid "Office"
 msgstr "Kancelář"
 
-#: qml/Main.qml:84 qml/Main.qml:220
+#: qml/Main.qml:89 qml/Main.qml:220
 msgctxt "@title navigation page"
 msgid "Browsers"
 msgstr "Prohlížeče"
 
-#: qml/Main.qml:85 qml/pages/TutorialsPage.qml:23
+#: qml/Main.qml:90 qml/pages/TutorialsPage.qml:23
 msgctxt "@title navigation page"
 msgid "Tutorials"
 msgstr "Návody"
 
-#: qml/Main.qml:86 qml/pages/AboutPage.qml:22
+#: qml/Main.qml:91 qml/pages/AboutPage.qml:22
 msgctxt "@title navigation page"
 msgid "About"
 msgstr "O aplikaci"
 
-#: qml/Main.qml:87 qml/pages/ContributePage.qml:27
+#: qml/Main.qml:92 qml/pages/ContributePage.qml:27
 #: qml/pages/ContributePage.qml:43
 msgctxt "@title navigation page"
 msgid "Contribute"
 msgstr "Přispějte"
 
-#: qml/Main.qml:184
+#: qml/Main.qml:189
 msgid "Show this screen at system startup"
 msgstr "Zobrazit tuto obrazovku při spuštění systému"
 
-#: qml/Main.qml:196
+#: qml/Main.qml:201
 msgid "Opens this screen automatically when you log in to your session"
 msgstr "Otevře tuto obrazovku automaticky po přihlášení do sezení"
 
-#: qml/Main.qml:216
+#: qml/Main.qml:217
 msgid "Install productivity tools or open online services."
 msgstr "Nainstalujte nástroje pro produktivitu nebo otevřete online služby."
 
@@ -214,7 +214,7 @@ msgid "Could not save the report."
 msgstr "Zprávu nelze uložit."
 
 #: qml/components/ReportDialog.qml:87 qml/components/ReportDialog.qml:141
-#: qml/pages/AboutPage.qml:121
+#: qml/pages/AboutPage.qml:127
 msgid "System Report"
 msgstr "Zpráva o systému"
 
@@ -276,140 +276,140 @@ msgstr "Obnovit"
 msgid "Refreshing…"
 msgstr "Obnovuje se…"
 
-#: qml/pages/AboutPage.qml:81
+#: qml/pages/AboutPage.qml:87
 msgid "Mainuan logo"
 msgstr "Logo Mainuan"
 
-#: qml/pages/AboutPage.qml:125
+#: qml/pages/AboutPage.qml:131
 msgid "Opens the hardware and software information for technical support"
 msgstr "Otevře informace o hardwaru a softwaru pro technickou podporu"
 
-#: qml/pages/AboutPage.qml:128
+#: qml/pages/AboutPage.qml:134
 msgid "Repository"
 msgstr "Repozitář"
 
-#: qml/pages/AboutPage.qml:139
+#: qml/pages/AboutPage.qml:145
 msgid "This Computer"
 msgstr "Tento počítač"
 
 # from mainuan-gestao-drivers
-#: qml/pages/AboutPage.qml:154
+#: qml/pages/AboutPage.qml:160
 msgid "Processor"
 msgstr "Procesor"
 
-#: qml/pages/AboutPage.qml:155
+#: qml/pages/AboutPage.qml:161
 msgid "Graphics"
 msgstr "Grafika"
 
-#: qml/pages/AboutPage.qml:156
+#: qml/pages/AboutPage.qml:162
 msgid "Memory in use"
 msgstr "Využitá paměť"
 
-#: qml/pages/AboutPage.qml:157
+#: qml/pages/AboutPage.qml:163
 msgid "Storage (system)"
 msgstr "Úložiště (systém)"
 
-#: qml/pages/AboutPage.qml:158
+#: qml/pages/AboutPage.qml:164
 msgctxt "@label installation date"
 msgid "Installation"
 msgstr "Instalace"
 
-#: qml/pages/AboutPage.qml:158
+#: qml/pages/AboutPage.qml:164
 msgid "Installation (estimated)"
 msgstr "Instalace (odhad)"
 
-#: qml/pages/AboutPage.qml:159
+#: qml/pages/AboutPage.qml:165
 msgid "Uptime"
 msgstr "Doba běhu"
 
-#: qml/pages/AboutPage.qml:178
+#: qml/pages/AboutPage.qml:184
 msgid "Credits"
 msgstr "Poděkování"
 
-#: qml/pages/AboutPage.qml:189
+#: qml/pages/AboutPage.qml:195
 msgid "Desktop environment and integration components."
 msgstr "Pracovní prostředí a integrační součásti."
 
-#: qml/pages/AboutPage.qml:201
+#: qml/pages/AboutPage.qml:207
 msgid "Distribution base and package repositories."
 msgstr "Základ distribuce a repozitáře balíčků."
 
-#: qml/pages/AboutPage.qml:210
+#: qml/pages/AboutPage.qml:216
 msgid ""
 "Free software. The license and the project history are in the repository."
 msgstr "Svobodný software. Licence a historie projektu jsou v repozitáři."
 
-#: qml/pages/AppearancePage.qml:41
+#: qml/pages/AppearancePage.qml:47
 msgid "Customize the colors, transparency and arrangement of your desktop."
 msgstr "Přizpůsobte barvy, průhlednost a uspořádání pracovní plochy."
 
-#: qml/pages/AppearancePage.qml:57
+#: qml/pages/AppearancePage.qml:63
 msgid "System Appearance"
 msgstr "Vzhled systému"
 
-#: qml/pages/AppearancePage.qml:79 qml/pages/AppearancePage.qml:89
+#: qml/pages/AppearancePage.qml:85 qml/pages/AppearancePage.qml:95
 msgid "Visual Style"
 msgstr "Vizuální styl"
 
-#: qml/pages/AppearancePage.qml:81
+#: qml/pages/AppearancePage.qml:87
 msgid ""
 "Changes the Plasma style and keeps the Mainuan color and your selected icons."
 msgstr "Změní styl Plasmy a zachová barvu Mainuan i vámi vybrané ikony."
 
-#: qml/pages/AppearancePage.qml:82
+#: qml/pages/AppearancePage.qml:88
 msgid "Available only on KDE Plasma."
 msgstr "Dostupné pouze v KDE Plasma."
 
-#: qml/pages/AppearancePage.qml:93
+#: qml/pages/AppearancePage.qml:99
 msgctxt "@option visual style"
 msgid "Blurred"
 msgstr "Rozmazaný"
 
-#: qml/pages/AppearancePage.qml:93
+#: qml/pages/AppearancePage.qml:99
 msgid "Dream theme: translucent panels with blur"
 msgstr "Motiv Dream: průsvitné panely s rozmazáním"
 
-#: qml/pages/AppearancePage.qml:94
+#: qml/pages/AppearancePage.qml:100
 msgctxt "@option visual style"
 msgid "Glass"
 msgstr "Skleněný"
 
-#: qml/pages/AppearancePage.qml:94
+#: qml/pages/AppearancePage.qml:100
 msgid "Tahoe theme: light panels with a glass effect"
 msgstr "Motiv Tahoe: světlé panely s efektem skla"
 
-#: qml/pages/AppearancePage.qml:95
+#: qml/pages/AppearancePage.qml:101
 msgid "Breeze theme: the default KDE look, without transparency"
 msgstr "Motiv Breeze: výchozí vzhled KDE, bez průhlednosti"
 
-#: qml/pages/AppearancePage.qml:95
+#: qml/pages/AppearancePage.qml:101
 msgctxt "@option visual style"
 msgid "Solid"
 msgstr "Plný"
 
-#: qml/pages/AppearancePage.qml:105 qml/pages/AppearancePage.qml:112
+#: qml/pages/AppearancePage.qml:111 qml/pages/AppearancePage.qml:118
 msgid "System Theme"
 msgstr "Motiv systému"
 
-#: qml/pages/AppearancePage.qml:106
+#: qml/pages/AppearancePage.qml:112
 msgid "Light or dark colors across the whole system."
 msgstr "Světlé nebo tmavé barvy v celém systému."
 
-#: qml/pages/AppearancePage.qml:115
+#: qml/pages/AppearancePage.qml:121
 msgctxt "@option color theme"
 msgid "Light"
 msgstr "Světlý"
 
-#: qml/pages/AppearancePage.qml:116
+#: qml/pages/AppearancePage.qml:122
 msgctxt "@option color theme"
 msgid "Dark"
 msgstr "Tmavý"
 
-#: qml/pages/AppearancePage.qml:126 qml/pages/AppearancePage.qml:134
+#: qml/pages/AppearancePage.qml:132 qml/pages/AppearancePage.qml:140
 msgid "Accent Color"
 msgstr "Barva zvýraznění"
 
-#: qml/pages/AppearancePage.qml:127
+#: qml/pages/AppearancePage.qml:133
 msgid ""
 "Applies the KDE color scheme, the Kora icons and the wallpaper, and the "
 "Mainuan avatar unless you use a picture of your own. Keeps the choice when "
@@ -420,15 +420,15 @@ msgstr ""
 "motivu."
 
 #. i18n: %1 is the accent color name
-#: qml/pages/AppearancePage.qml:158
+#: qml/pages/AppearancePage.qml:164
 msgid "Accent color %1"
 msgstr "Barva zvýraznění %1"
 
-#: qml/pages/AppearancePage.qml:191
+#: qml/pages/AppearancePage.qml:197
 msgid "Desktop Layout"
 msgstr "Rozvržení pracovní plochy"
 
-#: qml/pages/AppearancePage.qml:200
+#: qml/pages/AppearancePage.qml:206
 msgid ""
 "Choose how the panels are placed on the screen. Before each change the "
 "Welcome keeps a copy of the current layout."
@@ -436,34 +436,34 @@ msgstr ""
 "Vyberte, jak budou panely umístěny na obrazovce. Před každou změnou si "
 "uvítací aplikace uloží kopii aktuálního rozvržení."
 
-#: qml/pages/AppearancePage.qml:201
+#: qml/pages/AppearancePage.qml:207
 msgid "Layouts can only be applied inside a KDE Plasma session."
 msgstr "Rozvržení lze použít pouze v sezení KDE Plasma."
 
-#: qml/pages/AppearancePage.qml:278
+#: qml/pages/AppearancePage.qml:284
 msgctxt "@info layout status"
 msgid "In use"
 msgstr "Používá se"
 
-#: qml/pages/AppearancePage.qml:297
+#: qml/pages/AppearancePage.qml:303
 msgctxt "@action:button layout already applied"
 msgid "Applied"
 msgstr "Použito"
 
-#: qml/pages/AppearancePage.qml:297
+#: qml/pages/AppearancePage.qml:303
 msgctxt "@action:button"
 msgid "Apply"
 msgstr "Použít"
 
-#: qml/pages/AppearancePage.qml:301
+#: qml/pages/AppearancePage.qml:307
 msgid "Apply layout %1"
 msgstr "Použít rozvržení %1"
 
-#: qml/pages/AppearancePage.qml:301
+#: qml/pages/AppearancePage.qml:307
 msgid "Layout in use: %1"
 msgstr "Používané rozvržení: %1"
 
-#: qml/pages/AppearancePage.qml:315
+#: qml/pages/AppearancePage.qml:321
 msgid ""
 "Returns to the layout that was in use before the last change. Plasma "
 "restarts for a few seconds."
@@ -471,15 +471,15 @@ msgstr ""
 "Vrátí rozvržení, které bylo použito před poslední změnou. Plasma se na "
 "několik sekund restartuje."
 
-#: qml/pages/AppearancePage.qml:321
+#: qml/pages/AppearancePage.qml:327
 msgid "Restore Previous Layout"
 msgstr "Obnovit předchozí rozvržení"
 
-#: qml/pages/AppearancePage.qml:334
+#: qml/pages/AppearancePage.qml:340
 msgid "Restore previous layout?"
 msgstr "Obnovit předchozí rozvržení?"
 
-#: qml/pages/AppearancePage.qml:335
+#: qml/pages/AppearancePage.qml:341
 msgid ""
 "The panels go back to how they were before the last layout change. Plasma "
 "will restart for a few seconds."
@@ -487,12 +487,12 @@ msgstr ""
 "Panely se vrátí do stavu před poslední změnou rozvržení. Plasma se na "
 "několik sekund restartuje."
 
-#: qml/pages/AppearancePage.qml:339
+#: qml/pages/AppearancePage.qml:345
 msgctxt "@action:button"
 msgid "Restore"
 msgstr "Obnovit"
 
-#: qml/pages/AppearancePage.qml:347
+#: qml/pages/AppearancePage.qml:353
 msgctxt "@action:button"
 msgid "Cancel"
 msgstr "Zrušit"
@@ -1770,7 +1770,8 @@ msgstr "Selhalo: %1"
 msgid "Could not start Flatpak."
 msgstr "Nelze spustit Flatpak."
 
-#: src/services/StartupPreference.cpp:95 src/services/StartupPreference.cpp:112
+#: src/services/StartupPreference.cpp:102
+#: src/services/StartupPreference.cpp:119
 #, kde-format
 msgid "Could not change the startup preference."
 msgstr "Nelze změnit předvolbu spouštění."

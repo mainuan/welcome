@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: mainuan-welcome\n"
 "Report-Msgid-Bugs-To: https://github.com/mainuan/build/issues\n"
-"POT-Creation-Date: 2026-12-13 20:39-0300\n"
+"POT-Creation-Date: 2026-12-13 20:53-0300\n"
 "PO-Revision-Date: 2026-11-16 12:18-0300\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: fa <https://github.com/mainuan>\n"
@@ -33,52 +33,52 @@ msgstr ""
 "پیش از بستن برنامهٔ خوش‌آمدگویی، صبر کنید تا اعمال یا بازگردانی چیدمان تمام "
 "شود."
 
-#: qml/Main.qml:81 qml/pages/HomePage.qml:23
+#: qml/Main.qml:86 qml/pages/HomePage.qml:23
 msgctxt "@title navigation page"
 msgid "Home"
 msgstr "خانه"
 
-#: qml/Main.qml:82 qml/pages/AppearancePage.qml:23
-#: qml/pages/AppearancePage.qml:38
+#: qml/Main.qml:87 qml/pages/AppearancePage.qml:23
+#: qml/pages/AppearancePage.qml:44
 msgctxt "@title navigation page"
 msgid "Appearance"
 msgstr "ظاهر"
 
-#: qml/Main.qml:83 qml/Main.qml:216
+#: qml/Main.qml:88 qml/Main.qml:217
 msgctxt "@title navigation page"
 msgid "Office"
 msgstr "اداری"
 
-#: qml/Main.qml:84 qml/Main.qml:220
+#: qml/Main.qml:89 qml/Main.qml:220
 msgctxt "@title navigation page"
 msgid "Browsers"
 msgstr "مرورگرها"
 
-#: qml/Main.qml:85 qml/pages/TutorialsPage.qml:23
+#: qml/Main.qml:90 qml/pages/TutorialsPage.qml:23
 msgctxt "@title navigation page"
 msgid "Tutorials"
 msgstr "آموزش‌ها"
 
-#: qml/Main.qml:86 qml/pages/AboutPage.qml:22
+#: qml/Main.qml:91 qml/pages/AboutPage.qml:22
 msgctxt "@title navigation page"
 msgid "About"
 msgstr "درباره"
 
-#: qml/Main.qml:87 qml/pages/ContributePage.qml:27
+#: qml/Main.qml:92 qml/pages/ContributePage.qml:27
 #: qml/pages/ContributePage.qml:43
 msgctxt "@title navigation page"
 msgid "Contribute"
 msgstr "مشارکت"
 
-#: qml/Main.qml:184
+#: qml/Main.qml:189
 msgid "Show this screen at system startup"
 msgstr "نمایش این صفحه هنگام آغاز سیستم"
 
-#: qml/Main.qml:196
+#: qml/Main.qml:201
 msgid "Opens this screen automatically when you log in to your session"
 msgstr "هنگام ورود به نشست، این صفحه را به‌طور خودکار باز می‌کند"
 
-#: qml/Main.qml:216
+#: qml/Main.qml:217
 msgid "Install productivity tools or open online services."
 msgstr "ابزارهای بهره‌وری را نصب کنید یا خدمات برخط را باز کنید."
 
@@ -214,7 +214,7 @@ msgid "Could not save the report."
 msgstr "ذخیرهٔ گزارش ممکن نشد."
 
 #: qml/components/ReportDialog.qml:87 qml/components/ReportDialog.qml:141
-#: qml/pages/AboutPage.qml:121
+#: qml/pages/AboutPage.qml:127
 msgid "System Report"
 msgstr "گزارش سیستم"
 
@@ -276,142 +276,142 @@ msgstr "تازه‌سازی"
 msgid "Refreshing…"
 msgstr "در حال تازه‌سازی…"
 
-#: qml/pages/AboutPage.qml:81
+#: qml/pages/AboutPage.qml:87
 msgid "Mainuan logo"
 msgstr "نشان Mainuan"
 
-#: qml/pages/AboutPage.qml:125
+#: qml/pages/AboutPage.qml:131
 msgid "Opens the hardware and software information for technical support"
 msgstr "اطلاعات سخت‌افزار و نرم‌افزار را برای پشتیبانی فنی باز می‌کند"
 
-#: qml/pages/AboutPage.qml:128
+#: qml/pages/AboutPage.qml:134
 msgid "Repository"
 msgstr "مخزن"
 
-#: qml/pages/AboutPage.qml:139
+#: qml/pages/AboutPage.qml:145
 msgid "This Computer"
 msgstr "این رایانه"
 
 # from mainuan-gestao-drivers
-#: qml/pages/AboutPage.qml:154
+#: qml/pages/AboutPage.qml:160
 msgid "Processor"
 msgstr "پردازنده"
 
-#: qml/pages/AboutPage.qml:155
+#: qml/pages/AboutPage.qml:161
 msgid "Graphics"
 msgstr "گرافیک"
 
-#: qml/pages/AboutPage.qml:156
+#: qml/pages/AboutPage.qml:162
 msgid "Memory in use"
 msgstr "حافظهٔ در حال استفاده"
 
-#: qml/pages/AboutPage.qml:157
+#: qml/pages/AboutPage.qml:163
 msgid "Storage (system)"
 msgstr "فضای ذخیره‌سازی (سیستم)"
 
-#: qml/pages/AboutPage.qml:158
+#: qml/pages/AboutPage.qml:164
 msgctxt "@label installation date"
 msgid "Installation"
 msgstr "تاریخ نصب"
 
-#: qml/pages/AboutPage.qml:158
+#: qml/pages/AboutPage.qml:164
 msgid "Installation (estimated)"
 msgstr "تاریخ نصب (تخمینی)"
 
-#: qml/pages/AboutPage.qml:159
+#: qml/pages/AboutPage.qml:165
 msgid "Uptime"
 msgstr "مدت روشن بودن"
 
-#: qml/pages/AboutPage.qml:178
+#: qml/pages/AboutPage.qml:184
 msgid "Credits"
 msgstr "دست‌اندرکاران"
 
-#: qml/pages/AboutPage.qml:189
+#: qml/pages/AboutPage.qml:195
 msgid "Desktop environment and integration components."
 msgstr "محیط میزکار و مؤلفه‌های یکپارچه‌سازی."
 
-#: qml/pages/AboutPage.qml:201
+#: qml/pages/AboutPage.qml:207
 msgid "Distribution base and package repositories."
 msgstr "پایهٔ توزیع و مخزن‌های بسته."
 
-#: qml/pages/AboutPage.qml:210
+#: qml/pages/AboutPage.qml:216
 msgid ""
 "Free software. The license and the project history are in the repository."
 msgstr "نرم‌افزار آزاد. پروانه و تاریخچهٔ پروژه در مخزن موجود است."
 
-#: qml/pages/AppearancePage.qml:41
+#: qml/pages/AppearancePage.qml:47
 msgid "Customize the colors, transparency and arrangement of your desktop."
 msgstr "رنگ‌ها، شفافیت و چیدمان میزکار خود را سفارشی کنید."
 
-#: qml/pages/AppearancePage.qml:57
+#: qml/pages/AppearancePage.qml:63
 msgid "System Appearance"
 msgstr "ظاهر سیستم"
 
-#: qml/pages/AppearancePage.qml:79 qml/pages/AppearancePage.qml:89
+#: qml/pages/AppearancePage.qml:85 qml/pages/AppearancePage.qml:95
 msgid "Visual Style"
 msgstr "سبک بصری"
 
-#: qml/pages/AppearancePage.qml:81
+#: qml/pages/AppearancePage.qml:87
 msgid ""
 "Changes the Plasma style and keeps the Mainuan color and your selected icons."
 msgstr ""
 "سبک Plasma را تغییر می‌دهد و رنگ Mainuan و نمادهای انتخابی شما را حفظ می‌کند."
 
-#: qml/pages/AppearancePage.qml:82
+#: qml/pages/AppearancePage.qml:88
 msgid "Available only on KDE Plasma."
 msgstr "فقط در KDE Plasma در دسترس است."
 
 # reviewed: "مات" sugere fosco/opaco e confunde com Solid; blur = محو
-#: qml/pages/AppearancePage.qml:93
+#: qml/pages/AppearancePage.qml:99
 msgctxt "@option visual style"
 msgid "Blurred"
 msgstr "محو"
 
-#: qml/pages/AppearancePage.qml:93
+#: qml/pages/AppearancePage.qml:99
 msgid "Dream theme: translucent panels with blur"
 msgstr "پوستهٔ Dream: تابلوهای نیمه‌شفاف با تاری"
 
-#: qml/pages/AppearancePage.qml:94
+#: qml/pages/AppearancePage.qml:100
 msgctxt "@option visual style"
 msgid "Glass"
 msgstr "شیشه‌ای"
 
-#: qml/pages/AppearancePage.qml:94
+#: qml/pages/AppearancePage.qml:100
 msgid "Tahoe theme: light panels with a glass effect"
 msgstr "پوستهٔ Tahoe: تابلوهای روشن با جلوهٔ شیشه"
 
-#: qml/pages/AppearancePage.qml:95
+#: qml/pages/AppearancePage.qml:101
 msgid "Breeze theme: the default KDE look, without transparency"
 msgstr "پوستهٔ Breeze: ظاهر پیش‌فرض KDE، بدون شفافیت"
 
-#: qml/pages/AppearancePage.qml:95
+#: qml/pages/AppearancePage.qml:101
 msgctxt "@option visual style"
 msgid "Solid"
 msgstr "یکدست"
 
-#: qml/pages/AppearancePage.qml:105 qml/pages/AppearancePage.qml:112
+#: qml/pages/AppearancePage.qml:111 qml/pages/AppearancePage.qml:118
 msgid "System Theme"
 msgstr "پوستهٔ سیستم"
 
-#: qml/pages/AppearancePage.qml:106
+#: qml/pages/AppearancePage.qml:112
 msgid "Light or dark colors across the whole system."
 msgstr "رنگ‌های روشن یا تیره در سراسر سیستم."
 
-#: qml/pages/AppearancePage.qml:115
+#: qml/pages/AppearancePage.qml:121
 msgctxt "@option color theme"
 msgid "Light"
 msgstr "روشن"
 
-#: qml/pages/AppearancePage.qml:116
+#: qml/pages/AppearancePage.qml:122
 msgctxt "@option color theme"
 msgid "Dark"
 msgstr "تیره"
 
-#: qml/pages/AppearancePage.qml:126 qml/pages/AppearancePage.qml:134
+#: qml/pages/AppearancePage.qml:132 qml/pages/AppearancePage.qml:140
 msgid "Accent Color"
 msgstr "رنگ تأکیدی"
 
-#: qml/pages/AppearancePage.qml:127
+#: qml/pages/AppearancePage.qml:133
 msgid ""
 "Applies the KDE color scheme, the Kora icons and the wallpaper, and the "
 "Mainuan avatar unless you use a picture of your own. Keeps the choice when "
@@ -422,15 +422,15 @@ msgstr ""
 "می‌شود."
 
 #. i18n: %1 is the accent color name
-#: qml/pages/AppearancePage.qml:158
+#: qml/pages/AppearancePage.qml:164
 msgid "Accent color %1"
 msgstr "رنگ تأکیدی %1"
 
-#: qml/pages/AppearancePage.qml:191
+#: qml/pages/AppearancePage.qml:197
 msgid "Desktop Layout"
 msgstr "چیدمان میزکار"
 
-#: qml/pages/AppearancePage.qml:200
+#: qml/pages/AppearancePage.qml:206
 msgid ""
 "Choose how the panels are placed on the screen. Before each change the "
 "Welcome keeps a copy of the current layout."
@@ -438,34 +438,34 @@ msgstr ""
 "نحوهٔ قرارگیری تابلوها روی صفحه را انتخاب کنید. پیش از هر تغییر، برنامهٔ "
 "خوش‌آمدگویی رونوشتی از چیدمان کنونی نگه می‌دارد."
 
-#: qml/pages/AppearancePage.qml:201
+#: qml/pages/AppearancePage.qml:207
 msgid "Layouts can only be applied inside a KDE Plasma session."
 msgstr "چیدمان‌ها فقط درون یک نشست KDE Plasma قابل اعمال هستند."
 
-#: qml/pages/AppearancePage.qml:278
+#: qml/pages/AppearancePage.qml:284
 msgctxt "@info layout status"
 msgid "In use"
 msgstr "در حال استفاده"
 
-#: qml/pages/AppearancePage.qml:297
+#: qml/pages/AppearancePage.qml:303
 msgctxt "@action:button layout already applied"
 msgid "Applied"
 msgstr "اعمال‌شده"
 
-#: qml/pages/AppearancePage.qml:297
+#: qml/pages/AppearancePage.qml:303
 msgctxt "@action:button"
 msgid "Apply"
 msgstr "اعمال"
 
-#: qml/pages/AppearancePage.qml:301
+#: qml/pages/AppearancePage.qml:307
 msgid "Apply layout %1"
 msgstr "اعمال چیدمان %1"
 
-#: qml/pages/AppearancePage.qml:301
+#: qml/pages/AppearancePage.qml:307
 msgid "Layout in use: %1"
 msgstr "چیدمان در حال استفاده: %1"
 
-#: qml/pages/AppearancePage.qml:315
+#: qml/pages/AppearancePage.qml:321
 msgid ""
 "Returns to the layout that was in use before the last change. Plasma "
 "restarts for a few seconds."
@@ -473,15 +473,15 @@ msgstr ""
 "به چیدمانی که پیش از آخرین تغییر استفاده می‌شد بازمی‌گردد. Plasma برای چند "
 "ثانیه بازآغازی می‌شود."
 
-#: qml/pages/AppearancePage.qml:321
+#: qml/pages/AppearancePage.qml:327
 msgid "Restore Previous Layout"
 msgstr "بازگرداندن چیدمان پیشین"
 
-#: qml/pages/AppearancePage.qml:334
+#: qml/pages/AppearancePage.qml:340
 msgid "Restore previous layout?"
 msgstr "چیدمان پیشین بازگردانده شود؟"
 
-#: qml/pages/AppearancePage.qml:335
+#: qml/pages/AppearancePage.qml:341
 msgid ""
 "The panels go back to how they were before the last layout change. Plasma "
 "will restart for a few seconds."
@@ -489,12 +489,12 @@ msgstr ""
 "تابلوها به حالت پیش از آخرین تغییر چیدمان بازمی‌گردند. Plasma برای چند ثانیه "
 "بازآغازی خواهد شد."
 
-#: qml/pages/AppearancePage.qml:339
+#: qml/pages/AppearancePage.qml:345
 msgctxt "@action:button"
 msgid "Restore"
 msgstr "بازگرداندن"
 
-#: qml/pages/AppearancePage.qml:347
+#: qml/pages/AppearancePage.qml:353
 msgctxt "@action:button"
 msgid "Cancel"
 msgstr "لغو"
@@ -1752,7 +1752,8 @@ msgstr "شکست خورد: %1"
 msgid "Could not start Flatpak."
 msgstr "اجرای Flatpak ممکن نشد."
 
-#: src/services/StartupPreference.cpp:95 src/services/StartupPreference.cpp:112
+#: src/services/StartupPreference.cpp:102
+#: src/services/StartupPreference.cpp:119
 #, kde-format
 msgid "Could not change the startup preference."
 msgstr "تغییر ترجیح آغاز خودکار ممکن نشد."

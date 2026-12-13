@@ -23,8 +23,14 @@ Kirigami.Page {
     title: i18nc("@title navigation page", "Appearance")
     padding: 0
     background: Rectangle { color: page.pageColor }
-    // Plasma may not have answered yet when the Welcome starts at login.
-    onVisibleChanged: if (visible && layoutManager && !layoutManager.busy) layoutManager.refresh()
+    // Plasma may not have answered yet when the Welcome starts at login. The page
+    // is built visible, so the first show does not emit visibleChanged.
+    function refreshLayouts() {
+        if (visible && layoutManager && !layoutManager.busy)
+            layoutManager.refresh()
+    }
+    Component.onCompleted: refreshLayouts()
+    onVisibleChanged: refreshLayouts()
 
     component Separator: Rectangle {
         Layout.fillWidth: true

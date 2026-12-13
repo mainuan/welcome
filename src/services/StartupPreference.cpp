@@ -36,17 +36,24 @@ QString StartupPreference::firstLoginMarkerPath() const
 
 void StartupPreference::autostarted()
 {
-    const QString marker = firstLoginMarkerPath();
-    if (QFileInfo::exists(marker)) {
+    if (QFileInfo::exists(firstLoginMarkerPath())) {
         return;
     }
+    setShowAtStartup(false);
+    if (!m_showAtStartup) {
+        writeFirstLoginMarker();
+    }
+}
+
+// Without the marker the next autostarted run would opt out again.
+void StartupPreference::writeFirstLoginMarker() const
+{
+    const QString marker = firstLoginMarkerPath();
     QDir().mkpath(QFileInfo(marker).absolutePath());
     QSaveFile file(marker);
     if (!file.open(QIODevice::WriteOnly) || !file.commit()) {
         qCWarning(lcStartup) << "could not write" << marker << file.errorString();
-        return; // keep showing at login rather than hide it without the marker
     }
-    setShowAtStartup(false);
 }
 
 bool StartupPreference::showAtStartup() const
@@ -118,4 +125,7 @@ void StartupPreference::setShowAtStartup(bool show)
     m_showAtStartup = show;
     qCInfo(lcStartup) << "show at startup:" << show;
     emit showAtStartupChanged();
+    if (show && !QFileInfo::exists(firstLoginMarkerPath())) {
+        writeFirstLoginMarker(); // an opt-in before the first autostarted run must hold
+    }
 }

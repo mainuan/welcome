@@ -23,8 +23,14 @@ Kirigami.Page {
     padding: 0
     background: Rectangle { color: page.pageColor }
 
-    // Collected the first time the page is shown, never at startup.
-    onVisibleChanged: if (visible && !report.ready && !report.busy) report.refresh()
+    // Collected the first time the page is shown, never at startup. The page is
+    // built visible, so the first show does not emit visibleChanged.
+    function collectReport() {
+        if (visible && !report.ready && !report.busy)
+            report.refresh()
+    }
+    Component.onCompleted: collectReport()
+    onVisibleChanged: collectReport()
 
     component Chip: Rectangle {
         property string text: ""

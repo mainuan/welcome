@@ -215,6 +215,7 @@ private slots:
     void startupPreferenceIsStoredPerUser();
     void startupPreferenceReadsPlasmaOverrides();
     void startupPreferenceShowsOnFirstLoginOnly();
+    void startupPreferenceKeepsAnOptInBeforeTheFirstAutostart();
 };
 
 void MainuanTest::initTestCase()
@@ -2289,6 +2290,21 @@ void MainuanTest::startupPreferenceShowsOnFirstLoginOnly()
     QVERIFY(!StartupPreference(nullptr, home.path()).showAtStartup());
 
     // A user who ticks the box again keeps the Welcome at every login.
+    preference.setShowAtStartup(true);
+    preference.autostarted();
+    QVERIFY(preference.showAtStartup());
+    QVERIFY(StartupPreference(nullptr, home.path()).showAtStartup());
+}
+
+void MainuanTest::startupPreferenceKeepsAnOptInBeforeTheFirstAutostart()
+{
+    // Opted out in an older version (or in Plasma's Autostart settings), then
+    // ticked the box again before any autostarted run of this version.
+    QTemporaryDir home;
+    StartupPreference preference(nullptr, home.path());
+    preference.setShowAtStartup(false);
+    QVERIFY(!QFileInfo::exists(preference.firstLoginMarkerPath()));
+
     preference.setShowAtStartup(true);
     preference.autostarted();
     QVERIFY(preference.showAtStartup());
