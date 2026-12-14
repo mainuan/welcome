@@ -216,6 +216,7 @@ private slots:
     void startupPreferenceReadsPlasmaOverrides();
     void startupPreferenceShowsOnFirstLoginOnly();
     void startupPreferenceKeepsAnOptInBeforeTheFirstAutostart();
+    void startupPreferenceRetriesAFailedFirstLoginOptOut();
 };
 
 void MainuanTest::initTestCase()
@@ -2296,10 +2297,25 @@ void MainuanTest::startupPreferenceShowsOnFirstLoginOnly()
     QVERIFY(StartupPreference(nullptr, home.path()).showAtStartup());
 }
 
+void MainuanTest::startupPreferenceRetriesAFailedFirstLoginOptOut()
+{
+    // A file named "autostart" makes the per-user override impossible to write.
+    QTemporaryDir home;
+    QFile blocker(QDir(home.path()).filePath(QStringLiteral("autostart")));
+    QVERIFY(blocker.open(QIODevice::WriteOnly));
+    blocker.close();
+    StartupPreference preference(nullptr, home.path());
+    QSignalSpy failed(&preference, &StartupPreference::failed);
+
+    preference.autostarted();
+    QVERIFY(preference.showAtStartup());
+    QCOMPARE(failed.count(), 0);
+    QVERIFY(!QFileInfo::exists(preference.firstLoginMarkerPath()));
+}
+
 void MainuanTest::startupPreferenceKeepsAnOptInBeforeTheFirstAutostart()
 {
-    // Opted out in an older version (or in Plasma's Autostart settings), then
-    // ticked the box again before any autostarted run of this version.
+    // Opted out, then ticked the box again before any autostarted run of this version.
     QTemporaryDir home;
     StartupPreference preference(nullptr, home.path());
     preference.setShowAtStartup(false);

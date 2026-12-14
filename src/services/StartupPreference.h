@@ -37,6 +37,7 @@ signals:
 private:
     bool readOverride() const;
     void writeFirstLoginMarker() const;
+    bool storeOverride(bool show) const;
 
     QString m_configHome;
     bool m_showAtStartup = true;

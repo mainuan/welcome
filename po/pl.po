@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: mainuan-welcome\n"
 "Report-Msgid-Bugs-To: https://github.com/mainuan/build/issues\n"
-"POT-Creation-Date: 2026-12-13 20:53-0300\n"
+"POT-Creation-Date: 2026-12-13 21:15-0300\n"
 "PO-Revision-Date: 2026-11-16 12:18-0300\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: pl <https://github.com/mainuan>\n"
@@ -1797,8 +1797,7 @@ msgstr "Niepowodzenie: %1"
 msgid "Could not start Flatpak."
 msgstr "Nie można uruchomić Flatpak."
 
-#: src/services/StartupPreference.cpp:102
-#: src/services/StartupPreference.cpp:119
+#: src/services/StartupPreference.cpp:134
 #, kde-format
 msgid "Could not change the startup preference."
 msgstr "Nie można zmienić ustawienia uruchamiania."

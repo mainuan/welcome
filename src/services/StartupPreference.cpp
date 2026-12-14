@@ -17,6 +17,9 @@ StartupPreference::StartupPreference(QObject *parent, const QString &configHome)
                                         : configHome)
 {
     m_showAtStartup = !readOverride();
+    if (!m_showAtStartup && !QFileInfo::exists(firstLoginMarkerPath())) {
+        writeFirstLoginMarker(); // opted out before this version: the choice is already made
+    }
 }
 
 QString StartupPreference::desktopFileName()
@@ -39,10 +42,15 @@ void StartupPreference::autostarted()
     if (QFileInfo::exists(firstLoginMarkerPath())) {
         return;
     }
-    setShowAtStartup(false);
-    if (!m_showAtStartup) {
-        writeFirstLoginMarker();
+    if (m_showAtStartup) {
+        // A failure is only logged: the person changed nothing, and the next login retries.
+        if (!storeOverride(false)) {
+            return;
+        }
+        m_showAtStartup = false;
+        emit showAtStartupChanged();
     }
+    writeFirstLoginMarker();
 }
 
 // Without the marker the next autostarted run would opt out again.
@@ -89,37 +97,43 @@ bool StartupPreference::readOverride() const
     return false;
 }
 
+// Removes or writes the per-user Hidden=true entry; false when that fails.
+bool StartupPreference::storeOverride(bool show) const
+{
+    const QString path = overridePath();
+    if (show) {
+        if (QFileInfo::exists(path) && !QFile::remove(path)) {
+            qCWarning(lcStartup) << "could not remove" << path;
+            return false;
+        }
+        return true;
+    }
+    QDir().mkpath(QFileInfo(path).absolutePath());
+    QSaveFile file(path);
+    const QByteArray contents =
+        "# Written by Mainuan Welcome: do not show the Welcome when this user logs in.\n"
+        "# Delete this file, or tick the option in the Welcome, to show it again.\n"
+        "[Desktop Entry]\n"
+        "Type=Application\n"
+        "Name=Mainuan Welcome\n"
+        "Exec=mainuan-welcome\n"
+        "Hidden=true\n";
+    if (!file.open(QIODevice::WriteOnly) || file.write(contents) != contents.size() || !file.commit()) {
+        qCWarning(lcStartup) << "could not write" << path << file.errorString();
+        return false;
+    }
+    return true;
+}
+
 void StartupPreference::setShowAtStartup(bool show)
 {
     if (show == m_showAtStartup) {
         return;
     }
-
-    const QString path = overridePath();
-    if (show) {
-        if (QFileInfo::exists(path) && !QFile::remove(path)) {
-            qCWarning(lcStartup) << "could not remove" << path;
-            emit failed(i18n("Could not change the startup preference."));
-            emit showAtStartupChanged(); // restore the checkbox to the real state
-            return;
-        }
-    } else {
-        QDir().mkpath(QFileInfo(path).absolutePath());
-        QSaveFile file(path);
-        const QByteArray contents =
-            "# Written by Mainuan Welcome: do not show the Welcome when this user logs in.\n"
-            "# Delete this file, or tick the option in the Welcome, to show it again.\n"
-            "[Desktop Entry]\n"
-            "Type=Application\n"
-            "Name=Mainuan Welcome\n"
-            "Exec=mainuan-welcome\n"
-            "Hidden=true\n";
-        if (!file.open(QIODevice::WriteOnly) || file.write(contents) != contents.size() || !file.commit()) {
-            qCWarning(lcStartup) << "could not write" << path << file.errorString();
-            emit failed(i18n("Could not change the startup preference."));
-            emit showAtStartupChanged();
-            return;
-        }
+    if (!storeOverride(show)) {
+        emit failed(i18n("Could not change the startup preference."));
+        emit showAtStartupChanged(); // restore the checkbox to the real state
+        return;
     }
 
     m_showAtStartup = show;
