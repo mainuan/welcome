@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: mainuan-welcome\n"
 "Report-Msgid-Bugs-To: https://github.com/mainuan/build/issues\n"
-"POT-Creation-Date: 2026-11-19 01:53-0300\n"
+"POT-Creation-Date: 2026-12-13 21:15-0300\n"
 "PO-Revision-Date: 2026-11-16 11:52-0300\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: pt <https://github.com/mainuan>\n"
@@ -35,56 +35,56 @@ msgstr ""
 "Aguarde que a disposição termine de ser aplicada ou reposta antes de fechar "
 "as Boas-vindas."
 
-#: qml/Main.qml:81 qml/pages/HomePage.qml:23
+#: qml/Main.qml:86 qml/pages/HomePage.qml:23
 msgctxt "@title navigation page"
 msgid "Home"
 msgstr "Início"
 
-#: qml/Main.qml:82 qml/pages/AppearancePage.qml:23
-#: qml/pages/AppearancePage.qml:38
+#: qml/Main.qml:87 qml/pages/AppearancePage.qml:23
+#: qml/pages/AppearancePage.qml:44
 msgctxt "@title navigation page"
 msgid "Appearance"
 msgstr "Aparência"
 
-#: qml/Main.qml:83 qml/Main.qml:207
+#: qml/Main.qml:88 qml/Main.qml:217
 msgctxt "@title navigation page"
 msgid "Office"
 msgstr "Escritório"
 
-#: qml/Main.qml:84 qml/Main.qml:208
+#: qml/Main.qml:89 qml/Main.qml:220
 msgctxt "@title navigation page"
 msgid "Browsers"
 msgstr "Navegadores"
 
-#: qml/Main.qml:85 qml/pages/TutorialsPage.qml:23
+#: qml/Main.qml:90 qml/pages/TutorialsPage.qml:23
 msgctxt "@title navigation page"
 msgid "Tutorials"
 msgstr "Tutoriais"
 
-#: qml/Main.qml:86 qml/pages/AboutPage.qml:22
+#: qml/Main.qml:91 qml/pages/AboutPage.qml:22
 msgctxt "@title navigation page"
 msgid "About"
 msgstr "Acerca"
 
-#: qml/Main.qml:87 qml/pages/ContributePage.qml:27
+#: qml/Main.qml:92 qml/pages/ContributePage.qml:27
 #: qml/pages/ContributePage.qml:43
 msgctxt "@title navigation page"
 msgid "Contribute"
 msgstr "Contribuir"
 
-#: qml/Main.qml:184
+#: qml/Main.qml:189
 msgid "Show this screen at system startup"
 msgstr "Mostrar este ecrã ao iniciar o sistema"
 
-#: qml/Main.qml:196
+#: qml/Main.qml:201
 msgid "Opens this screen automatically when you log in to your session"
 msgstr "Abre este ecrã automaticamente quando inicia a sua sessão"
 
-#: qml/Main.qml:207
+#: qml/Main.qml:217
 msgid "Install productivity tools or open online services."
 msgstr "Instale ferramentas de produtividade ou abra serviços online."
 
-#: qml/Main.qml:208
+#: qml/Main.qml:220
 msgid "Choose your preferred browser to surf the web."
 msgstr "Escolha o seu navegador preferido para navegar na Web."
 
@@ -218,7 +218,7 @@ msgid "Could not save the report."
 msgstr "Não foi possível guardar o relatório."
 
 #: qml/components/ReportDialog.qml:87 qml/components/ReportDialog.qml:141
-#: qml/pages/AboutPage.qml:121
+#: qml/pages/AboutPage.qml:127
 msgid "System Report"
 msgstr "Relatório do Sistema"
 
@@ -282,144 +282,144 @@ msgstr "Atualizar"
 msgid "Refreshing…"
 msgstr "A atualizar…"
 
-#: qml/pages/AboutPage.qml:81
+#: qml/pages/AboutPage.qml:87
 msgid "Mainuan logo"
 msgstr "Logótipo do Mainuan"
 
-#: qml/pages/AboutPage.qml:125
+#: qml/pages/AboutPage.qml:131
 msgid "Opens the hardware and software information for technical support"
 msgstr "Abre as informações de hardware e software para o suporte técnico"
 
-#: qml/pages/AboutPage.qml:128
+#: qml/pages/AboutPage.qml:134
 msgid "Repository"
 msgstr "Repositório"
 
-#: qml/pages/AboutPage.qml:139
+#: qml/pages/AboutPage.qml:145
 msgid "This Computer"
 msgstr "Este Computador"
 
 # from mainuan-gestao-drivers
-#: qml/pages/AboutPage.qml:154
+#: qml/pages/AboutPage.qml:160
 msgid "Processor"
 msgstr "Processador"
 
-#: qml/pages/AboutPage.qml:155
+#: qml/pages/AboutPage.qml:161
 msgid "Graphics"
 msgstr "Gráficos"
 
-#: qml/pages/AboutPage.qml:156
+#: qml/pages/AboutPage.qml:162
 msgid "Memory in use"
 msgstr "Memória em uso"
 
-#: qml/pages/AboutPage.qml:157
+#: qml/pages/AboutPage.qml:163
 msgid "Storage (system)"
 msgstr "Armazenamento (sistema)"
 
-#: qml/pages/AboutPage.qml:158
+#: qml/pages/AboutPage.qml:164
 msgctxt "@label installation date"
 msgid "Installation"
 msgstr "Instalação"
 
-#: qml/pages/AboutPage.qml:158
+#: qml/pages/AboutPage.qml:164
 msgid "Installation (estimated)"
 msgstr "Instalação (estimada)"
 
-#: qml/pages/AboutPage.qml:159
+#: qml/pages/AboutPage.qml:165
 msgid "Uptime"
 msgstr "Ligado há"
 
-#: qml/pages/AboutPage.qml:178
+#: qml/pages/AboutPage.qml:184
 msgid "Credits"
 msgstr "Créditos"
 
-#: qml/pages/AboutPage.qml:189
+#: qml/pages/AboutPage.qml:195
 msgid "Desktop environment and integration components."
 msgstr "Ambiente de trabalho e componentes de integração."
 
-#: qml/pages/AboutPage.qml:201
+#: qml/pages/AboutPage.qml:207
 msgid "Distribution base and package repositories."
 msgstr "Base da distribuição e repositórios de pacotes."
 
-#: qml/pages/AboutPage.qml:210
+#: qml/pages/AboutPage.qml:216
 msgid ""
 "Free software. The license and the project history are in the repository."
 msgstr ""
 "Software livre. A licença e o histórico do projeto estão no repositório."
 
-#: qml/pages/AppearancePage.qml:41
+#: qml/pages/AppearancePage.qml:47
 msgid "Customize the colors, transparency and arrangement of your desktop."
 msgstr ""
 "Personalize as cores, a transparência e a disposição do seu ambiente de "
 "trabalho."
 
-#: qml/pages/AppearancePage.qml:57
+#: qml/pages/AppearancePage.qml:63
 msgid "System Appearance"
 msgstr "Aparência do Sistema"
 
-#: qml/pages/AppearancePage.qml:79 qml/pages/AppearancePage.qml:89
+#: qml/pages/AppearancePage.qml:85 qml/pages/AppearancePage.qml:95
 msgid "Visual Style"
 msgstr "Estilo Visual"
 
-#: qml/pages/AppearancePage.qml:81
+#: qml/pages/AppearancePage.qml:87
 msgid ""
 "Changes the Plasma style and keeps the Mainuan color and your selected icons."
 msgstr ""
 "Muda o estilo do Plasma e mantém a cor do Mainuan e os ícones que selecionou."
 
-#: qml/pages/AppearancePage.qml:82
+#: qml/pages/AppearancePage.qml:88
 msgid "Available only on KDE Plasma."
 msgstr "Disponível apenas no KDE Plasma."
 
-#: qml/pages/AppearancePage.qml:93
+#: qml/pages/AppearancePage.qml:99
 msgctxt "@option visual style"
 msgid "Blurred"
 msgstr "Desfocado"
 
-#: qml/pages/AppearancePage.qml:93
+#: qml/pages/AppearancePage.qml:99
 msgid "Dream theme: translucent panels with blur"
 msgstr "Tema Dream: painéis translúcidos com desfocagem"
 
-#: qml/pages/AppearancePage.qml:94
+#: qml/pages/AppearancePage.qml:100
 msgctxt "@option visual style"
 msgid "Glass"
 msgstr "Vidro"
 
-#: qml/pages/AppearancePage.qml:94
+#: qml/pages/AppearancePage.qml:100
 msgid "Tahoe theme: light panels with a glass effect"
 msgstr "Tema Tahoe: painéis claros com efeito de vidro"
 
-#: qml/pages/AppearancePage.qml:95
+#: qml/pages/AppearancePage.qml:101
 msgid "Breeze theme: the default KDE look, without transparency"
 msgstr "Tema Breeze: o aspeto predefinido do KDE, sem transparência"
 
-#: qml/pages/AppearancePage.qml:95
+#: qml/pages/AppearancePage.qml:101
 msgctxt "@option visual style"
 msgid "Solid"
 msgstr "Sólido"
 
-#: qml/pages/AppearancePage.qml:105 qml/pages/AppearancePage.qml:112
+#: qml/pages/AppearancePage.qml:111 qml/pages/AppearancePage.qml:118
 msgid "System Theme"
 msgstr "Tema do Sistema"
 
-#: qml/pages/AppearancePage.qml:106
+#: qml/pages/AppearancePage.qml:112
 msgid "Light or dark colors across the whole system."
 msgstr "Cores claras ou escuras em todo o sistema."
 
-#: qml/pages/AppearancePage.qml:115
+#: qml/pages/AppearancePage.qml:121
 msgctxt "@option color theme"
 msgid "Light"
 msgstr "Claro"
 
-#: qml/pages/AppearancePage.qml:116
+#: qml/pages/AppearancePage.qml:122
 msgctxt "@option color theme"
 msgid "Dark"
 msgstr "Escuro"
 
-#: qml/pages/AppearancePage.qml:126 qml/pages/AppearancePage.qml:134
+#: qml/pages/AppearancePage.qml:132 qml/pages/AppearancePage.qml:140
 msgid "Accent Color"
 msgstr "Cor de Destaque"
 
-#: qml/pages/AppearancePage.qml:127
+#: qml/pages/AppearancePage.qml:133
 msgid ""
 "Applies the KDE color scheme, the Kora icons and the wallpaper, and the "
 "Mainuan avatar unless you use a picture of your own. Keeps the choice when "
@@ -430,17 +430,17 @@ msgstr ""
 "de estilo ou de tema."
 
 #. i18n: %1 is the accent color name
-#: qml/pages/AppearancePage.qml:158
+#: qml/pages/AppearancePage.qml:164
 msgid "Accent color %1"
 msgstr "Cor de destaque %1"
 
 # reviewed: cabeçalho demasiado longo (34 car.); a secção escolhe a disposição
 # dos painéis e evita o conflito Ecrã/Ambiente de Trabalho
-#: qml/pages/AppearancePage.qml:191
+#: qml/pages/AppearancePage.qml:197
 msgid "Desktop Layout"
 msgstr "Disposição dos Painéis"
 
-#: qml/pages/AppearancePage.qml:200
+#: qml/pages/AppearancePage.qml:206
 msgid ""
 "Choose how the panels are placed on the screen. Before each change the "
 "Welcome keeps a copy of the current layout."
@@ -448,34 +448,34 @@ msgstr ""
 "Escolha como os painéis são colocados no ecrã. Antes de cada alteração, as "
 "Boas-vindas guardam uma cópia da disposição atual."
 
-#: qml/pages/AppearancePage.qml:201
+#: qml/pages/AppearancePage.qml:207
 msgid "Layouts can only be applied inside a KDE Plasma session."
 msgstr "As disposições só podem ser aplicadas numa sessão do KDE Plasma."
 
-#: qml/pages/AppearancePage.qml:278
+#: qml/pages/AppearancePage.qml:284
 msgctxt "@info layout status"
 msgid "In use"
 msgstr "Em uso"
 
-#: qml/pages/AppearancePage.qml:297
+#: qml/pages/AppearancePage.qml:303
 msgctxt "@action:button layout already applied"
 msgid "Applied"
 msgstr "Aplicada"
 
-#: qml/pages/AppearancePage.qml:297
+#: qml/pages/AppearancePage.qml:303
 msgctxt "@action:button"
 msgid "Apply"
 msgstr "Aplicar"
 
-#: qml/pages/AppearancePage.qml:301
+#: qml/pages/AppearancePage.qml:307
 msgid "Apply layout %1"
 msgstr "Aplicar a disposição %1"
 
-#: qml/pages/AppearancePage.qml:301
+#: qml/pages/AppearancePage.qml:307
 msgid "Layout in use: %1"
 msgstr "Disposição em uso: %1"
 
-#: qml/pages/AppearancePage.qml:315
+#: qml/pages/AppearancePage.qml:321
 msgid ""
 "Returns to the layout that was in use before the last change. Plasma "
 "restarts for a few seconds."
@@ -483,15 +483,15 @@ msgstr ""
 "Volta à disposição que estava em uso antes da última alteração. O Plasma "
 "reinicia durante alguns segundos."
 
-#: qml/pages/AppearancePage.qml:321
+#: qml/pages/AppearancePage.qml:327
 msgid "Restore Previous Layout"
 msgstr "Repor a Disposição Anterior"
 
-#: qml/pages/AppearancePage.qml:334
+#: qml/pages/AppearancePage.qml:340
 msgid "Restore previous layout?"
 msgstr "Repor a disposição anterior?"
 
-#: qml/pages/AppearancePage.qml:335
+#: qml/pages/AppearancePage.qml:341
 msgid ""
 "The panels go back to how they were before the last layout change. Plasma "
 "will restart for a few seconds."
@@ -499,12 +499,12 @@ msgstr ""
 "Os painéis voltam a ficar como estavam antes da última alteração de "
 "disposição. O Plasma será reiniciado durante alguns segundos."
 
-#: qml/pages/AppearancePage.qml:339
+#: qml/pages/AppearancePage.qml:345
 msgctxt "@action:button"
 msgid "Restore"
 msgstr "Repor"
 
-#: qml/pages/AppearancePage.qml:347
+#: qml/pages/AppearancePage.qml:353
 msgctxt "@action:button"
 msgid "Cancel"
 msgstr "Cancelar"
@@ -1599,7 +1599,7 @@ msgctxt "@info %1 is an application or component name"
 msgid "Could not open %1."
 msgstr "Não foi possível abrir %1."
 
-#: src/services/LayoutService.cpp:36 src/services/LayoutService.cpp:409
+#: src/services/LayoutService.cpp:36 src/services/LayoutService.cpp:406
 #, kde-format
 msgid "Invalid layout."
 msgstr "Disposição inválida."
@@ -1679,72 +1679,72 @@ msgctxt "desktop layout name"
 msgid "Tiling"
 msgstr "Mosaico"
 
-#: src/services/LayoutService.cpp:394
+#: src/services/LayoutService.cpp:391
 #, kde-format
 msgid "Could not measure the layout segments."
 msgstr "Não foi possível medir os segmentos da disposição."
 
-#: src/services/LayoutService.cpp:400
+#: src/services/LayoutService.cpp:397
 #, kde-format
 msgid "The segments did not settle without overlapping on this screen."
 msgstr "Os segmentos não estabilizaram sem se sobreporem neste ecrã."
 
-#: src/services/LayoutService.cpp:416
+#: src/services/LayoutService.cpp:413
 #, kde-format
 msgid "Plasma did not respond; open the Welcome inside a KDE Plasma session."
 msgstr "O Plasma não respondeu; abra as Boas-vindas numa sessão do KDE Plasma."
 
-#: src/services/LayoutService.cpp:423
+#: src/services/LayoutService.cpp:420
 #, kde-format
 msgid "Checking the launcher of the %1 layout…"
 msgstr "A verificar o lançador da disposição %1…"
 
-#: src/services/LayoutService.cpp:426
+#: src/services/LayoutService.cpp:423
 #, kde-format
 msgid "Could not load the layout scripts; nothing was changed."
 msgstr "Não foi possível carregar os scripts da disposição; nada foi alterado."
 
-#: src/services/LayoutService.cpp:437
+#: src/services/LayoutService.cpp:434
 #, kde-format
 msgid "Could not save a copy of the current layout; nothing was changed."
 msgstr ""
 "Não foi possível guardar uma cópia da disposição atual; nada foi alterado."
 
-#: src/services/LayoutService.cpp:440
+#: src/services/LayoutService.cpp:437
 #, kde-format
 msgid "Applying the %1 layout…"
 msgstr "A aplicar a disposição %1…"
 
 #. i18n: %1 is a complete sentence explaining why the layout failed.
-#: src/services/LayoutService.cpp:445
+#: src/services/LayoutService.cpp:442
 #, kde-format
 msgid "%1 The previous layout was restored."
 msgstr "%1 A disposição anterior foi reposta."
 
 #. i18n: “Restore Previous Layout” is the button on the Appearance page.
-#: src/services/LayoutService.cpp:447
+#: src/services/LayoutService.cpp:444
 #, kde-format
 msgid "%1 Could not restore automatically; use “Restore Previous Layout”."
 msgstr ""
 "%1 Não foi possível repor automaticamente; use “Repor a Disposição Anterior”."
 
 #. i18n: %2 is the raw error reported by Plasma.
-#: src/services/LayoutService.cpp:459
+#: src/services/LayoutService.cpp:456
 #, kde-format
 msgid "Could not apply the %1 layout (%2)."
 msgstr "Não foi possível aplicar a disposição %1 (%2)."
 
-#: src/services/LayoutService.cpp:469
+#: src/services/LayoutService.cpp:466
 #, kde-format
 msgid "The %1 layout was not completed."
 msgstr "A disposição %1 não ficou completa."
 
-#: src/services/LayoutService.cpp:474
+#: src/services/LayoutService.cpp:471
 #, kde-format
 msgid "%1 layout applied."
 msgstr "Disposição %1 aplicada."
 
-#: src/services/LayoutService.cpp:478
+#: src/services/LayoutService.cpp:475
 #, kde-format
 msgid ""
 "%1 layout applied. Drag windows while holding Shift to snap them into the "
@@ -1753,23 +1753,23 @@ msgstr ""
 "Disposição %1 aplicada. Arraste as janelas com a tecla Shift carregada para "
 "as encaixar nos mosaicos."
 
-#: src/services/LayoutService.cpp:479
+#: src/services/LayoutService.cpp:476
 #, kde-format
 msgid "%1 layout applied, but the KWin tiles could not be configured."
 msgstr ""
 "Disposição %1 aplicada, mas não foi possível configurar os mosaicos do KWin."
 
-#: src/services/LayoutService.cpp:554
+#: src/services/LayoutService.cpp:551
 #, kde-format
 msgid "Restoring the previous layout; Plasma will be restarted…"
 msgstr "A repor a disposição anterior; o Plasma será reiniciado…"
 
-#: src/services/LayoutService.cpp:556
+#: src/services/LayoutService.cpp:553
 #, kde-format
 msgid "Previous layout restored."
 msgstr "Disposição anterior reposta."
 
-#: src/services/LayoutService.cpp:557
+#: src/services/LayoutService.cpp:554
 #, kde-format
 msgid "Could not restore the previous layout."
 msgstr "Não foi possível repor a disposição anterior."
@@ -1816,7 +1816,7 @@ msgstr "Falhou: %1"
 msgid "Could not start Flatpak."
 msgstr "Não foi possível iniciar o Flatpak."
 
-#: src/services/StartupPreference.cpp:75 src/services/StartupPreference.cpp:92
+#: src/services/StartupPreference.cpp:134
 #, kde-format
 msgid "Could not change the startup preference."
 msgstr "Não foi possível alterar a preferência de arranque."

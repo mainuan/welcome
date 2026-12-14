@@ -196,6 +196,11 @@ int main(int argc, char *argv[])
         }
         window->show();
     }
+    // After the window is up: a load failure must not use up the first login,
+    // and a failure to save is shown by Main.qml.
+    if (app.arguments().contains(QStringLiteral("--autostart"))) {
+        startupPreference.autostarted();
+    }
 
     QObject::connect(&singleInstance, &SingleInstance::activationRequested, &app,
                      [rootObject](const QString &activationToken) {

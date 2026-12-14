@@ -214,6 +214,9 @@ private slots:
     void startupPreferenceDefaultsToShown();
     void startupPreferenceIsStoredPerUser();
     void startupPreferenceReadsPlasmaOverrides();
+    void startupPreferenceShowsOnFirstLoginOnly();
+    void startupPreferenceKeepsAnOptInBeforeTheFirstAutostart();
+    void startupPreferenceRetriesAFailedFirstLoginOptOut();
 };
 
 void MainuanTest::initTestCase()
@@ -2274,6 +2277,54 @@ void MainuanTest::startupPreferenceIsStoredPerUser()
 
     preference.setShowAtStartup(true); // no-op
     QCOMPARE(changed.count(), 2);
+}
+
+void MainuanTest::startupPreferenceShowsOnFirstLoginOnly()
+{
+    QTemporaryDir home;
+    StartupPreference preference(nullptr, home.path());
+
+    // First autostarted login: shown now, hidden from the next login on.
+    preference.autostarted();
+    QVERIFY(!preference.showAtStartup());
+    QVERIFY(QFileInfo::exists(preference.firstLoginMarkerPath()));
+    QVERIFY(!StartupPreference(nullptr, home.path()).showAtStartup());
+
+    // A user who ticks the box again keeps the Welcome at every login.
+    preference.setShowAtStartup(true);
+    preference.autostarted();
+    QVERIFY(preference.showAtStartup());
+    QVERIFY(StartupPreference(nullptr, home.path()).showAtStartup());
+}
+
+void MainuanTest::startupPreferenceRetriesAFailedFirstLoginOptOut()
+{
+    // A file named "autostart" makes the per-user override impossible to write.
+    QTemporaryDir home;
+    QFile blocker(QDir(home.path()).filePath(QStringLiteral("autostart")));
+    QVERIFY(blocker.open(QIODevice::WriteOnly));
+    blocker.close();
+    StartupPreference preference(nullptr, home.path());
+    QSignalSpy failed(&preference, &StartupPreference::failed);
+
+    preference.autostarted();
+    QVERIFY(preference.showAtStartup());
+    QCOMPARE(failed.count(), 0);
+    QVERIFY(!QFileInfo::exists(preference.firstLoginMarkerPath()));
+}
+
+void MainuanTest::startupPreferenceKeepsAnOptInBeforeTheFirstAutostart()
+{
+    // Opted out, then ticked the box again before any autostarted run of this version.
+    QTemporaryDir home;
+    StartupPreference preference(nullptr, home.path());
+    preference.setShowAtStartup(false);
+    QVERIFY(!QFileInfo::exists(preference.firstLoginMarkerPath()));
+
+    preference.setShowAtStartup(true);
+    preference.autostarted();
+    QVERIFY(preference.showAtStartup());
+    QVERIFY(StartupPreference(nullptr, home.path()).showAtStartup());
 }
 
 void MainuanTest::startupPreferenceReadsPlasmaOverrides()
