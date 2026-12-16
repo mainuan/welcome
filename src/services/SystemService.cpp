@@ -47,8 +47,7 @@ QString installedLogo()
     }
     return {};
 }
-// Stable command from the separately packaged Mainuan Drivers application.
-// Welcome does not probe its version or manage its installation.
+// Stable public launcher; the driver tool manages its own version and permissions.
 const QString kDriverManager = QStringLiteral("mainuan-drivers");
 
 // Global themes store defaults separately from the user's overrides. Not every
@@ -492,7 +491,7 @@ void SystemService::readPlasmaVersion()
 void SystemService::refreshDiagnostics()
 {
     m_driversAvailable = !QStandardPaths::findExecutable(kDriverManager).isEmpty();
-    // i18n: The status refers to the independently packaged Mainuan Drivers application.
+    // i18n: "Gestão de Drivers" is the Mainuan driver manager application.
     m_driversStatus = m_driversAvailable ? i18n("Driver Manager available")
                                          : i18n("Driver Manager not installed");
 
