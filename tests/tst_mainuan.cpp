@@ -904,7 +904,7 @@ void MainuanTest::opensIndependentDriverManagerVersions()
     QFETCH(QByteArray, toolVersion);
     PlasmaSandbox sandbox;
     const QString bin = sandbox.home() + "/bin";
-    const QString executable = bin + "/mainuan-gestao-drivers";
+    const QString executable = bin + "/mainuan-drivers";
     PlasmaSandbox::write(executable,
         "#!/bin/bash\nprintf '%s\\n' '" + toolVersion
         + "' \"$#\" \"$UID\" \"$EUID\" \"$WAYLAND_DISPLAY\" \"$DISPLAY\" \"$XDG_SESSION_TYPE\" "
@@ -942,9 +942,13 @@ void MainuanTest::reportsMissingOrBrokenDriverManager()
     const QString legacy = bin + "/kubuntu-driver-manager";
     PlasmaSandbox::write(legacy, "#!/bin/bash\nprintf 'legacy called\\n' >\"$MOCK_DRIVERS_LOG\"\n");
     QVERIFY(QFile::setPermissions(legacy, QFileDevice::ReadOwner | QFileDevice::ExeOwner));
+    // The previous Mainuan executable must not be used as a fallback.
+    const QString former = bin + "/mainuan-gestao-drivers";
+    PlasmaSandbox::write(former, "#!/bin/bash\nprintf 'former launcher called\\n' >\"$MOCK_DRIVERS_LOG\"\n");
+    QVERIFY(QFile::setPermissions(former, QFileDevice::ReadOwner | QFileDevice::ExeOwner));
     // A desktop entry alone cannot make an absent executable available.
-    PlasmaSandbox::write(sandbox.data() + "/applications/org.mainuan.GestaoDrivers.desktop",
-        "[Desktop Entry]\nType=Application\nExec=mainuan-gestao-drivers\nName=Gestão de Drivers\n");
+    PlasmaSandbox::write(sandbox.data() + "/applications/org.mainuan.Drivers.desktop",
+        "[Desktop Entry]\nType=Application\nExec=mainuan-drivers\nName=Mainuan Drivers\n");
     qputenv("PATH", bin.toUtf8());
     qputenv("MOCK_DRIVERS_LOG", sandbox.log().toUtf8());
     SystemService service(nullptr, sandbox.home());
@@ -953,7 +957,7 @@ void MainuanTest::reportsMissingOrBrokenDriverManager()
     service.performAction(QStringLiteral("drivers"));
     QVERIFY(service.lastMessage().contains(QStringLiteral("Driver Manager is not installed")));
     QVERIFY(!QFile::exists(sandbox.log()));
-    const QString executable = bin + "/mainuan-gestao-drivers";
+    const QString executable = bin + "/mainuan-drivers";
     PlasmaSandbox::write(executable, "#!/nonexistent/mainuan-drivers-interpreter\n");
     QVERIFY(QFile::setPermissions(executable, QFileDevice::ReadOwner | QFileDevice::ExeOwner));
     service.refresh();

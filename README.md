@@ -38,21 +38,21 @@ Os temas, esquemas Dream, ícones Kora, wallpapers, avatares e plasmoides person
 - Sete layouts do Plasma: Clássico (5 barras), 3 barras, Barra única, Tiling, Painel superior, Lomiri e Barra W7, com verificação de widgets, backup automático e restauração.
 - Instalação de suítes de escritório e navegadores (entre eles FreeOffice, Vivaldi e Zen) via Flatpak ou pacote Debian, com progresso, mensagens de erro acessíveis e autenticação do sistema quando necessária.
 - Perfis de antivírus, firewall e codecs; atalhos para Google Docs e Office 365.
-- Atalho para o [Mainuan Gestão de Drivers](https://github.com/mainuan/mainuan-gestao-drivers), quando instalado.
+- Atalho para o [Mainuan Drivers](https://github.com/mainuan/mainuan-drivers), quando instalado.
 - Relatório da máquina (coletado só quando pedido, sem identificadores sensíveis), tutoriais locais, página de contribuição por Pix com QR Code gerado localmente e opção de abrir no login.
 
 ## Instalação
 
-O Welcome já vem instalado na ISO do Mainuan. Para instalar ou atualizar manualmente, baixe `mainuan-welcome_1.0.1_amd64.deb` e `SHA256SUMS` da [última release](https://github.com/mainuan/welcome/releases/latest) e, na pasta dos dois arquivos:
+O Welcome já vem instalado na ISO do Mainuan. Para instalar ou atualizar manualmente, baixe `mainuan-welcome_1.2.1_amd64.deb` e `SHA256SUMS` da [última release](https://github.com/mainuan/welcome/releases/latest) e, na pasta dos dois arquivos:
 
 ```bash
 sha256sum --check --ignore-missing SHA256SUMS
-sudo apt install ./mainuan-welcome_1.0.1_amd64.deb
+sudo apt install ./mainuan-welcome_1.2.1_amd64.deb
 ```
 
 Para reinstalar a mesma versão, acrescente `--reinstall`. As Releases do GitHub não são um repositório APT: atualizações não chegam sozinhas por `apt upgrade`.
 
-> **Vindo de uma versão experimental 2.x?** A 1.0 foi a primeira versão oficial e é numericamente inferior à série 2.x (`dpkg --compare-versions 2.3.1.5 gt 1.0` retorna zero). Confira a versão instalada com `dpkg-query -W -f='${Version}\n' mainuan-welcome` e autorize o downgrade explicitamente com `sudo apt install --allow-downgrades ./mainuan-welcome_1.0.1_amd64.deb`. Não há epoch nem migração automática; se uma fonte APT ainda oferecer 2.x, o APT pode voltar a preferi-la. Detalhes em [docs/releasing.md](docs/releasing.md).
+> **Vindo de uma versão experimental 2.x?** A 1.0 foi a primeira versão oficial e é numericamente inferior à série 2.x (`dpkg --compare-versions 2.3.1.5 gt 1.0` retorna zero). Confira a versão instalada com `dpkg-query -W -f='${Version}\n' mainuan-welcome` e autorize o downgrade explicitamente com `sudo apt install --allow-downgrades ./mainuan-welcome_1.2.1_amd64.deb`. Não há epoch nem migração automática; se uma fonte APT ainda oferecer 2.x, o APT pode voltar a preferi-la. Detalhes em [docs/releasing.md](docs/releasing.md).
 
 ## Uso
 
@@ -122,8 +122,8 @@ python3 .github/scripts/check_release.py tests build/release-tests.xml
 
 # pacote
 dpkg-buildpackage -us -uc -b
-python3 .github/scripts/check_release.py package ../mainuan-welcome_1.0.1_amd64.deb --version 1.0.1
-lintian --fail-on error ../mainuan-welcome_1.0.1_amd64.deb
+python3 .github/scripts/check_release.py package ../mainuan-welcome_1.2.1_amd64.deb --version 1.2.1
+lintian --fail-on error ../mainuan-welcome_1.2.1_amd64.deb
 ```
 
 Para rodar sem instalar: `./build/bin/mainuan-welcome`. Os testes usam diretórios temporários, ferramentas simuladas e um D-Bus privado; não instalam aplicativos nem alteram a sessão Plasma.

@@ -48,7 +48,7 @@ QString installedLogo()
     return {};
 }
 // Stable public launcher; the driver tool manages its own version and permissions.
-const QString kDriverManager = QStringLiteral("mainuan-gestao-drivers");
+const QString kDriverManager = QStringLiteral("mainuan-drivers");
 
 // Global themes store defaults separately from the user's overrides. Not every
 // launcher inherits Plasma's XDG_CONFIG_DIRS augmentation, so include kdedefaults

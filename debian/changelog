@@ -1,3 +1,13 @@
+mainuan-welcome (1.2.1) resolute; urgency=medium
+
+  * Replaces the former standalone driver-manager launcher with the new
+    Mainuan Drivers application, opened through its stable mainuan-drivers
+    executable. Keeps the Welcome loosely coupled: no version probing,
+    installation dependency or fallback to legacy driver tools.
+  * Updates the project links and regression tests for the new application.
+
+ -- ruscher <rruscher@gmail.com>  Wed, 16 Dec 2026 01:12:00 -0300
+
 mainuan-welcome (1.2.0) resolute; urgency=medium
 
   * Abre sozinho só no primeiro login: a primeira abertura pelo autostart
