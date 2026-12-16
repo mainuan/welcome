@@ -122,7 +122,7 @@ python3 .github/scripts/check_release.py tests build/release-tests.xml
 
 # pacote
 dpkg-buildpackage -us -uc -b
-python3 .github/scripts/check_release.py package ../mainuan-welcome_1.2.1_amd64.deb --version 1.0.1
+python3 .github/scripts/check_release.py package ../mainuan-welcome_1.2.1_amd64.deb --version 1.2.1
 lintian --fail-on error ../mainuan-welcome_1.2.1_amd64.deb
 ```
 

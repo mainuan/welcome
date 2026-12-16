@@ -47,8 +47,8 @@ QString installedLogo()
     }
     return {};
 }
-// Stable public launcher; the driver tool manages its own version and permissions.
-// Mainuan Drivers is a separate application; keep this integration loosely coupled.
+// Stable command from the separately packaged Mainuan Drivers application.
+// Welcome does not probe its version or manage its installation.
 const QString kDriverManager = QStringLiteral("mainuan-drivers");
 
 // Global themes store defaults separately from the user's overrides. Not every
