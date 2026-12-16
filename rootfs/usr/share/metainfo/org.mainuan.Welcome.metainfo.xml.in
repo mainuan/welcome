@@ -16,6 +16,11 @@
   <url type="homepage">https://github.com/mainuan/welcome</url>
   <url type="bugtracker">https://github.com/mainuan/build/issues</url>
   <releases>
+    <release version="1.2.1" date="2026-12-16" type="stable">
+      <description translate="no">
+        <p>Updates the driver-manager shortcut to the independent Mainuan Drivers application, launched through its mainuan-drivers command.</p>
+      </description>
+    </release>
     <release version="1.2.0" date="2026-12-13" type="stable">
       <description translate="no">
         <p>Opens by itself on the first login only; ticking the startup option again keeps it at every login.</p>

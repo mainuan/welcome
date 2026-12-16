@@ -32,16 +32,16 @@ It is a native C++17, Qt 6/QML and Kirigami application, with no Electron, Node.
 - Seven Plasma layouts (Classic 5 panels, 3 panels, Single panel, Tiling, Top panel, Lomiri, W7 panel) with widget checks, automatic backup and restore.
 - Installation of office suites and browsers (FreeOffice, Vivaldi, Zen and others) through Flatpak or Debian packages, with progress and system authentication when needed.
 - Antivirus, firewall and codec profiles; Google Docs and Office 365 shortcuts.
-- Shortcut to [Mainuan Gestão de Drivers](https://github.com/mainuan/mainuan-gestao-drivers) when installed.
+- Shortcut to [Mainuan Drivers](https://github.com/mainuan/mainuan-drivers) when installed.
 - On-demand machine report, local tutorials, Pix donation page with a locally generated QR code, and an open-at-login option.
 
 ## Installation
 
-Welcome is preinstalled on the Mainuan ISO. To install it manually, download `mainuan-welcome_1.0.1_amd64.deb` and `SHA256SUMS` from the [latest release](https://github.com/mainuan/welcome/releases/latest), then:
+Welcome is preinstalled on the Mainuan ISO. To install it manually, download `mainuan-welcome_1.2.1_amd64.deb` and `SHA256SUMS` from the [latest release](https://github.com/mainuan/welcome/releases/latest), then:
 
 ```bash
 sha256sum --check --ignore-missing SHA256SUMS
-sudo apt install ./mainuan-welcome_1.0.1_amd64.deb
+sudo apt install ./mainuan-welcome_1.2.1_amd64.deb
 ```
 
 Coming from an experimental 2.x build? 1.0 is numerically lower, so add `--allow-downgrades`. See [docs/releasing.md](docs/releasing.md) (Portuguese).

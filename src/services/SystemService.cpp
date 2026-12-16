@@ -48,7 +48,8 @@ QString installedLogo()
     return {};
 }
 // Stable public launcher; the driver tool manages its own version and permissions.
-const QString kDriverManager = QStringLiteral("mainuan-gestao-drivers");
+// Mainuan Drivers is a separate application; keep this integration loosely coupled.
+const QString kDriverManager = QStringLiteral("mainuan-drivers");
 
 // Global themes store defaults separately from the user's overrides. Not every
 // launcher inherits Plasma's XDG_CONFIG_DIRS augmentation, so include kdedefaults
@@ -491,7 +492,7 @@ void SystemService::readPlasmaVersion()
 void SystemService::refreshDiagnostics()
 {
     m_driversAvailable = !QStandardPaths::findExecutable(kDriverManager).isEmpty();
-    // i18n: "Gestão de Drivers" is the Mainuan driver manager application.
+    // i18n: The status refers to the independently packaged Mainuan Drivers application.
     m_driversStatus = m_driversAvailable ? i18n("Driver Manager available")
                                          : i18n("Driver Manager not installed");
 
